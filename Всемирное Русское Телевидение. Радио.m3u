@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Беларусь", Альфа Радио (Беларусь)
 http://live.alpha.by:7000/alpha
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Novoe_Radio_Lgo.png" group-title="Беларусь", Новое Радио HD (Беларусь)
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Беларусь", Новое Радио HD (Беларусь)
 http://live.novoeradio.by:8081/live/novoeradio_1080p/chunks.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://www.prfm.ru/logo/mir-belarus-logo.png" group-title="Беларусь", Радио Мир HD (Беларусь)
@@ -11,14 +11,8 @@ https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://tvnews.by/uploads/posts/2018-09/1537284073_center-fm-logo.jpg" group-title="Беларусь", Радио Центр HD (Беларусь)
 https://centrfm.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://humorfm.by/assets/i/hdr-logo.png" group-title="Беларусь", Юмор FM HD (Беларусь)
-https://player.humorfm.by/mylive/humStudio-low/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://topradio.me/assets/image/radio/100/golos-berlina.webp" group-title="Германия", Голос Берлина
 http://rb-stream.de:8000/rrb_128.mp3
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Казахстан", Avtoradio (Казахстан)
-http://178.88.167.62:8080/AVTORADIO_256
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Казахстан", Казахское Радио
 https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
@@ -89,9 +83,6 @@ http://control.craftradio.ru:8000/39_84c50340
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/comedy-radio.png" group-title="Россия", Comedy Radio (Новосибирск)
 http://online-2.gkvr.ru:8000/comedy_nsb_64.aac
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/comedy-radio.png" group-title="Россия", Comedy Radio (Омск)
-http://92.124.146.69:8181/comedy_omsk
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/comedy-radio.png" group-title="Россия", Comedy Radio (Пермь)
 http://online-2.gkvr.ru:8000/comedy_prm_64.aac
 
@@ -106,9 +97,6 @@ http://dfm.hostingradio.ru/dfm128.mp3
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/europa-plus-radio.png" group-title="Россия", Europa Plus
 http://emgregion.hostingradio.ru:8064/moscow.europaplus.mp3
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/europa-plus-radio.png" group-title="Россия", Europa Plus (Брянск)
-http://fmstream.ru:11000/europa_plus-bryansk
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/europa-plus-radio.png" group-title="Россия", Europa Plus (Уфа)
 http://emgregion.hostingradio.ru:8064/ufa.europaplus.mp3
@@ -125,23 +113,11 @@ http://tntradio.hostingradio.ru:8027/tntmr256.mp3
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://fonmusicradio.ru/img/logo.png" group-title="Россия", FON Music Radio
 http://tntradio.hostingradio.ru:8027/hhr256.mp3
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://fonmusicradio.ru/img/logo.png" group-title="Россия", FON Music Radio (Кропоткин)
-http://www.radioregion.tv:8000/tnt-music-region
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://pic.rutubelist.ru/user/37/bd/37bde787b4d831443fb3a27e9c3a630b.jpg" group-title="Россия", Like FM
 http://gpm.hostingradio.ru/gpm-likefm495.aacp
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/2/23/Love_radio_logo.png/170px-Love_radio_logo.png" group-title="Россия", Love Radio
-http://5.178.80.42:8004/12_love_256
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/2/23/Love_radio_logo.png/170px-Love_radio_logo.png" group-title="Россия", Love Radio
 http://vmg33.ru:8000/lovemskmain
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/2/23/Love_radio_logo.png/170px-Love_radio_logo.png" group-title="Россия", Love Radio
-http://vmg33.ru:8000/lovemskrez1
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/2/23/Love_radio_logo.png/170px-Love_radio_logo.png" group-title="Россия", Love Radio
-http://vmg33.ru:8000/lovemskrez2
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/2/23/Love_radio_logo.png/170px-Love_radio_logo.png" group-title="Россия", Love Radio (Брянск)
 http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_love_128_reg_80933
@@ -173,26 +149,20 @@ http://85.116.124.200:8000/;
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/avtoradio.png" group-title="Россия", Авторадио (Тюмень)
 http://89.204.58.59:8000/ar_72_01
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/avtoradio.png" group-title="Россия", Авторадио (Уфа)
-http://92.50.177.134:8000/ar_02_01
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/vesti-fm.png" group-title="Россия", Вести FM
-http://icecast.vgtrk.cdnvideo.ru/vestifm
+http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_192kbps
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/vesti-fm.png" group-title="Россия", Вести FM (Брянск)
 http://fmstream.ru:11000/vestifm-bryansk
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/vesti-fm.png" group-title="Россия", Вести FM (Веб-камера)
-https://stream.smotrim.ru/hls/vesti_fm/playlist_2.m3u8
+https://stream.smotrim.ru/hls/vesti_fm/playlist_3.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/vesti-fm.png" group-title="Россия", Вести FM HD (Веб-камера)
-https://stream.smotrim.ru/hls/vesti_fm/playlist_6.m3u8
+https://stream.smotrim.ru/hls/vesti_fm/playlist_5.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Говорит Москва HD
 https://video.govoritmoskva.ru/rufm/index.m3u8
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Дальнобой FM
-https://dalnoboyfm.radiopark2000x.ru:4005/stream
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/detskoe-radio.png" group-title="Россия", Детское радио
 http://gpm.hostingradio.ru/gpm-detifm495.aacp
@@ -205,9 +175,6 @@ http://a5.radioheart.ru:8012/RH1916
 
 #EXTINF:-1 tvg-id="dorozhnoe-radio" tvg-logo="https://epg.iptvx.one/picons/dorozhnoe-radio.png" group-title="Россия", Дорожное радио
 http://emgregion.hostingradio.ru:8064/moscow.dorognoe.mp3
-
-#EXTINF:-1 tvg-id="dorozhnoe-radio" tvg-logo="https://epg.iptvx.one/picons/dorozhnoe-radio.png" group-title="Россия", Дорожное радио (Брянск)
-http://fmstream.ru:11000/dorognoe-bryansk
 
 #EXTINF:-1 tvg-id="dorozhnoe-radio" tvg-logo="https://epg.iptvx.one/picons/dorozhnoe-radio.png" group-title="Россия", Дорожное радио (Ноябрьск)
 http://control.craftradio.ru:8000/87_5cd6b434
@@ -239,9 +206,6 @@ http://radio.nikatv.ru/;.mp4
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Новое Радио
 http://icecast.newradio.cdnvideo.ru/newradio3
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Новое Радио (Брянск)
-http://fmstream.ru:11000/novoe-bryansk
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="http://s.rbk.ru/v1_companies_s3/media/trademarks/aa92eeee-f6ca-4a7d-a288-066f7880373b.jpg" group-title="Россия", Песни от всей души
 http://povd.hostingradio.ru/povd128.aacp
 
@@ -260,9 +224,6 @@ http://95.104.192.220:8001/radio2x2.ogg
 #EXTINF:-1 tvg-id="radio-na7xolmax" tvg-logo="https://epg.iptvx.one/picons/radio-na7xolmax.png" group-title="Россия", Радио 7 на семи холмах
 http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
 
-#EXTINF:-1 tvg-id="radio-na7xolmax" tvg-logo="https://epg.iptvx.one/picons/radio-na7xolmax.png" group-title="Россия", Радио 7 на семи холмах (Брянск)
-http://fmstream.ru:11000/radio7-bryansk
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="http://rossaprimavera.ru/static/files/8a0491fab88a.jpg" group-title="Россия", Радио Sputnik
 http://icecast-rian.cdnvideo.ru/voicerushi
 
@@ -274,9 +235,6 @@ http://listen6.myradio24.com:9000/angels
 
 #EXTINF:-1 tvg-id="radio-vania" tvg-logo="https://iptvx.one/picons/radio-vania.png" group-title="Россия", Радио Ваня
 http://icecast-radiovanya.cdnvideo.ru:8000/radiovanya
-
-#EXTINF:-1 tvg-id="radio-vania" tvg-logo="https://iptvx.one/picons/radio-vania.png" group-title="Россия", Радио Ваня (Брянск)
-http://fmstream.ru:11000/vanya-bryansk
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/radio-vania.png" group-title="Россия", Радио Ваня. Иванушки International
 http://icecast-radiovanya.cdnvideo.ru:8000/rv_ivanushki
@@ -314,9 +272,6 @@ http://www.gorodfm.ru/hls/test.m3u8
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/grozny.png" group-title="Россия", Радио Грозный
 https://e10-ll.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/hls_live/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/radio-dacha.png" group-title="Россия", Радио Дача
-http://5.178.80.42:8004/14_dacha_256
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/radio-dacha.png" group-title="Россия", Радио Дача (Брянск)
 http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_dacha_128_reg_45389
 
@@ -338,20 +293,17 @@ http://radiozenit.hostingradio.ru/radiozenit256.mp3
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Радио Кавказ
 http://radio.alania.net:8000/kvk
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Радио Калина Красная (Брянск)
-http://fmstream.ru:11000/kalina-bryansk
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Радио Книга
 http://bookradio.hostingradio.ru:8069/fm
 
 #EXTINF:-1 tvg-id="radio-kp" tvg-logo="https://epg.iptvx.one/picons/radio-kp.png" group-title="Россия", Радио Комсомольская правда
 http://kpradio.hostingradio.ru:8000/128
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/radio-mayak.png" group-title="Россия", Радио Маяк
-http://icecast.vgtrk.cdnvideo.ru/mayakfm
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Радио Культура
+http://icecast.vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/radio-mayak.png" group-title="Россия", Радио Маяк (Брянск)
-http://fmstream.ru:11000/mayak-bryansk
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/radio-mayak.png" group-title="Россия", Радио Маяк
+http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
 
 #EXTINF:-1 tvg-id="radio-mir" tvg-logo="https://epg.iptvx.one/picons/radio-mir.png" group-title="Россия", Радио Мир
 http://icecast-mirtv.cdnvideo.ru:8000/radio_mir_256
@@ -392,9 +344,6 @@ http://gpm.hostingradio.ru/gpm-energyfm495.aacp
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/retro-fm.png" group-title="Россия", Ретро FM
 http://emgregion.hostingradio.ru:8064/moscow.retrofm.mp3
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/retro-fm.png" group-title="Россия", Ретро FM (Брянск)
-http://fmstream.ru:11000/retrofm-bryansk
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/retro-fm.png" group-title="Россия", Ретро FM (Омск)
 https://ural56-icecast.cdnvideo.ru/Retro_Orsk
 
@@ -406,9 +355,6 @@ http://rusradio.hostingradio.ru/rusradio128.mp3
 
 #EXTINF:-1 tvg-id="russkoe-radio" tvg-logo="https://epg.iptvx.one/picons/russkoe-radio.png" group-title="Россия", Русское Радио
 http://vmg33.ru:8000/rrmsk
-
-#EXTINF:-1 tvg-id="russkoe-radio" tvg-logo="https://epg.iptvx.one/picons/russkoe-radio.png" group-title="Россия", Русское Радио (Брянск)
-http://fmstream.ru:11000/russkoe_radio-bryansk
 
 #EXTINF:-1 tvg-id="russkoe-radio" tvg-logo="https://epg.iptvx.one/picons/russkoe-radio.png" group-title="Россия", Русское Радио (Челябинск)
 http://online-2.gkvr.ru:8000/rusradio_che_64.aac
