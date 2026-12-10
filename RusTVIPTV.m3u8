@@ -2864,6 +2864,9 @@ http://31.131.141.195:8000/play/1080/index.m3u8
 #EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Детские телеканалы", Карусель
 http://185.46.16.239:8000/Karusel
 
+#EXTINF:-1 tvg-id="kinomult" tvg-logo="https://epg.iptvx.one/picons/kinomult.png" group-title="Детские телеканалы", КиноМульт
+https://tvset.xz666.duckdns.org/kinomult/index.m3u8
+
 #EXTINF:-1 tvg-id="mama" tvg-logo="https://epg.iptvx.one/picons/mama.png" group-title="Детские телеканалы", Мама
 http://217.113.25.19:6333/play/a01d/index.m3u8
 
@@ -6064,6 +6067,9 @@ https://stitch.teletarget.ru/vintera/novellatv/index.m3u8
 
 #EXTINF:-1 tvg-id="nst" tvg-logo="https://epg.iptvx.one/picons/nst.png" group-title="Фильмовые и сериальные телеканалы", НСТ International
 http://178.134.1.158:8081/nst/index.m3u8
+
+#EXTINF:-1 tvg-id="patriot" tvg-logo="https://epg.iptvx.one/picons/patriot.png" group-title="Фильмовые и сериальные телеканалы", Патриот
+https://tvset.xz666.duckdns.org/patriot/index.m3u8
 
 #EXTINF:-1 tvg-id="pobeda" tvg-logo="https://epg.iptvx.one/picons/pobeda.png" group-title="Фильмовые и сериальные телеканалы", Победа
 https://streaming.thestream.cyou/live/43.m3u8
