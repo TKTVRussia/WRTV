@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Абхазия", Абхазское Радио
+http://37.18.12.89:8000/
+
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Беларусь", Альфа Радио (Беларусь)
 http://live.alpha.by:7000/alpha
 
@@ -16,12 +19,6 @@ http://rb-stream.de:8000/rrb_128.mp3
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Казахстан", Казахское Радио
 https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Непризнанные территории России", Абхазское Радио
-http://37.18.12.89:8000/
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Непризнанные территории России", Радио Харьков
-http://node1.craftradio.ru:8000/215_55AE795B
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="http://pic.rtbcdn.ru/user/3e/29/3e29fdeccaed03b6498a58f01f3ac3c0.jpeg" group-title="Новороссия", Play FM
 https://radio.play-fm.ru:8001/playfm
@@ -299,7 +296,7 @@ http://bookradio.hostingradio.ru:8069/fm
 #EXTINF:-1 tvg-id="radio-kp" tvg-logo="https://epg.iptvx.one/picons/radio-kp.png" group-title="Россия", Радио Комсомольская правда
 http://kpradio.hostingradio.ru:8000/128
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Радио Культура
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://dancemelody.ru/edd/cultura.webp" group-title="Россия", Радио Культура
 http://icecast.vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/radio-mayak.png" group-title="Россия", Радио Маяк
@@ -382,4 +379,7 @@ http://gpm.hostingradio.ru/gpm-humorfm495.aacp
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://top-radio.ru/assets/image/radio/180/radiounost.png" group-title="Россия", Юность
 http://icecast.vgtrk.cdnvideo.ru/unost_mp3_192kbps
+
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Харьков", Радио Харьков
+http://node1.craftradio.ru:8000/215_55AE795B
 
