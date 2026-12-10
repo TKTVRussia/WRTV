@@ -257,11 +257,20 @@ http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEu
 #EXTINF:-1 tvg-id="5kanal-ru" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="Vitrina TV", Пятый канал HD
 http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjEvdHY1LzV0di9zdHJlYW1zLmpzb24=
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://abaza.tv/bitrix/templates/.default/img/logo.png" group-title="Абхазские телеканалы", Абаза ТВ HD (Сухум)
+http://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
+
 #EXTINF:-1 tvg-id="belarus1" tvg-logo="https://epg.iptvx.one/picons/belarus1hd.png" group-title="Белорусские телеканалы", Беларусь 1
 http://194.158.222.36:6101/
 
 #EXTINF:-1 tvg-id="belarus1" tvg-logo="https://epg.iptvx.one/picons/belarus1hd.png" group-title="Белорусские телеканалы", Беларусь 1 HD
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8
+
+#EXTINF:-1 tvg-id="belarus1" tvg-logo="https://epg.iptvx.one/picons/belarus1hd.png" group-title="Белорусские телеканалы", Беларусь 1 HD
+https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="belarus1" tvg-logo="https://epg.iptvx.one/picons/belarus1hd.png" group-title="Белорусские телеканалы", Беларусь 1 HD
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="belarus2" tvg-logo="https://epg.iptvx.one/picons/belarus2hd.png" group-title="Белорусские телеканалы", Беларусь 2
 http://194.158.222.36:6111/
@@ -269,11 +278,17 @@ http://194.158.222.36:6111/
 #EXTINF:-1 tvg-id="belarus2" tvg-logo="https://epg.iptvx.one/picons/belarus2hd.png" group-title="Белорусские телеканалы", Беларусь 2 HD
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
 
+#EXTINF:-1 tvg-id="belarus2" tvg-logo="https://epg.iptvx.one/picons/belarus2hd.png" group-title="Белорусские телеканалы", Беларусь 2 HD
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="belarus24" tvg-logo="https://epg.iptvx.one/picons/belarus24.png" group-title="Белорусские телеканалы", Беларусь 24
 http://ott-7.sevstar.net/belarus24/index.m3u8
 
 #EXTINF:-1 tvg-id="belarus24" tvg-logo="https://epg.iptvx.one/picons/belarus24.png" group-title="Белорусские телеканалы", Беларусь 24
 https://edge35.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_b1010000_sleng.m3u8
+
+#EXTINF:-1 tvg-id="belarus24" tvg-logo="https://epg.iptvx.one/picons/belarus24.png" group-title="Белорусские телеканалы", Беларусь 24
+https://streaming.thestream.cyou/live/7003.m3u8
 
 #EXTINF:-1 tvg-id="belarus24" tvg-logo="https://epg.iptvx.one/picons/belarus24.png" group-title="Белорусские телеканалы", Беларусь 24 HD
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
@@ -287,14 +302,23 @@ http://194.158.222.36:6108/
 #EXTINF:-1 tvg-id="belarus3" tvg-logo="https://epg.iptvx.one/picons/belarus3hd.png" group-title="Белорусские телеканалы", Беларусь 3 HD
 https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_w1684528521_b5160000_sleng.m3u8
 
+#EXTINF:-1 tvg-id="belarus3" tvg-logo="https://epg.iptvx.one/picons/belarus3hd.png" group-title="Белорусские телеканалы", Беларусь 3 HD
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="belarus4-vitebsk" tvg-logo="https://epg.iptvx.one/picons/belarus4-vitebsk.png" group-title="Белорусские телеканалы", Беларусь 4 Витебск HD
 https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="belarus4-gomel" tvg-logo="https://epg.iptvx.one/picons/belarus4-gomel.png" group-title="Белорусские телеканалы", Беларусь 4 Гомель HD
 http://46.56.85.151:8080/0.m3u8
 
+#EXTINF:-1 tvg-id="belarus4-gomel" tvg-logo="https://epg.iptvx.one/picons/belarus4-gomel.png" group-title="Белорусские телеканалы", Беларусь 4 Гомель HD
+https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="belarus5" tvg-logo="https://epg.iptvx.one/picons/belarus5hd.png" group-title="Белорусские телеканалы", Беларусь 5 HD
 https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/playlist.m3u8
+
+#EXTINF:-1 tvg-id="belarus5" tvg-logo="https://epg.iptvx.one/picons/belarus5hd.png" group-title="Белорусские телеканалы", Беларусь 5 HD
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="rtr-belarus" tvg-logo="https://epg.iptvx.one/picons/rtr-belarus.png" group-title="Белорусские телеканалы", Беларусь РТР
 http://194.158.222.36:6106/
@@ -346,6 +370,9 @@ http://178.172.150.223:80/sporttv/index.m3u8
 
 #EXTINF:-1 tvg-id="stv-by" tvg-logo="https://epg.iptvx.one/picons/stv-by.png" group-title="Белорусские телеканалы", СТВ
 http://194.158.222.36:6103/
+
+#EXTINF:-1 tvg-id="stv-by" tvg-logo="https://epg.iptvx.one/picons/stv-by.png" group-title="Белорусские телеканалы", СТВ
+http://86.57.147.236/HLS/ctvby/playlist.m3u8
 
 #EXTINF:-1 tvg-id="stv-by" tvg-logo="https://epg.iptvx.one/picons/stv-by.png" group-title="Белорусские телеканалы", СТВ HD
 https://edge42.dc.beltelecom.by/ctv/_definst_/ctv.stream/chunklist.m3u8
@@ -3176,13 +3203,16 @@ https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
 #EXTINF:-1 tvg-id="no_epg_music" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", TMF RUS HD
 https://edge1-eu-west.picarto.tv/stream/hls/golive+TMFRUS/1_0/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://images-s.kinorium.com/movie/poster/774471/w1500_55651301.jpg" group-title="Кинозалы", Tom and Jerry HD
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://i.pinimg.com/474x/f7/42/b2/f742b2c6fd62b691d11a7db144041ad2.jpg" group-title="Кинозалы", Tom and Jerry HD
 https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", TV12 GUDAUTA HD
+http://185.221.213.254:8080/Mafia2/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="http://static1-repo.aif.ru/1/1b/543523/ceb407644273c289f3d55deb9eeede51.jpg" group-title="Кинозалы", Брянский спорт HD
 https://sportcams.varyag.net:88/hls/cam1.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", Чип и Дейл HD
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://i.pinimg.com/originals/01/dc/e2/01dce2acb29c7ce2edebd5337187a99b.jpg" group-title="Кинозалы", Чип и Дейл HD
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="Кинозалы Antenna", Antenna Азиатские боевики HD
@@ -3476,7 +3506,7 @@ http://fl1003.bozztv.com/glb/ushba66/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы Ushba TV", Gameplay Трейлеры HD
 http://fl1003.bozztv.com/ushba44/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="http://images-s.kinorium.com/movie/plogo/225307/h280_56320964.png" group-title="Кинозалы Ushba TV", Mr. Bean HD
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://i.pinimg.com/originals/df/eb/9b/dfeb9b03f713f27bac621834d676531f.png" group-title="Кинозалы Ushba TV", Mr. Bean HD
 http://fl1003.bozztv.com/ushba45/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_sport" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы Ushba TV", SPOOPS HD
@@ -3506,10 +3536,10 @@ https://fl1003.bozztv.com/ushba64/index.m3u8
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы Ushba TV", Кинозал 3 HD
 https://fl1003.bozztv.com/ushba65/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="http://images-s.kinorium.com/movie/poster/578724/w1500_52089511.jpg" group-title="Кинозалы Ushba TV", Маша и Медведь
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://uma-static.rtbcdn.ru/cwebp/pic/cardimage/0f/48/0f4801a619b229408c28c0aeffb5262e.jpg" group-title="Кинозалы Ushba TV", Маша и Медведь
 https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="http://images-s.kinorium.com/movie/poster/578724/w1500_53574553.jpg" group-title="Кинозалы Ushba TV", Маша и Медведь (Английский)
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://i.pinimg.com/originals/4e/3b/86/4e3b8648f389bf16f5a854bdad083574.jpg" group-title="Кинозалы Ushba TV", Маша и Медведь (Английский)
 https://rpn3.bozztv.com/dvrfl07/ushba78/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы Ushba TV", Обучалка 1 HD
@@ -3565,6 +3595,18 @@ http://fl1003.bozztv.com/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы Ushba TV", Русские фильмы. Z
 http://fl1003.bozztv.com/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы Ushba TV", Танцы HD
+https://rpn3.bozztv.com/dvrfl07/ushba55/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы Ushba TV", Танцы HD
+http://fl1003.bozztv.com/ushba55/mono.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://u2.9111s.ru/uploads/202304/04/d220b6253ee45c20bbebc416f4c3468c.jpg" group-title="Кинозалы Ushba TV", ТикТок HD
+https://rpn3.bozztv.com/dvrfl07/ushba61/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://u2.9111s.ru/uploads/202304/04/d220b6253ee45c20bbebc416f4c3468c.jpg" group-title="Кинозалы Ushba TV", ТикТок HD
+http://fl1003.bozztv.com/ushba61/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-anatomiya-strasti/picon.png" group-title="Кинозалы Ещё", Ещё Анатомия страсти HD
 https://cdn.rostelekom-cdn.sbs/live/hJ7Q3WneonQjSUeo.m3u8
@@ -4060,9 +4102,6 @@ http://cdn2.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://epg.iptvx.one/picons/ntv-xit.png" group-title="НТВ", НТВ-Хит
 http://cdn2.ntv.ru/th_hit/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Непризнанные территории России", Абаза ТВ HD
-http://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://i.imgur.com/pVPTl8J.png" group-title="Новороссия", За! ТВ
 https://streaming.televizor-24-tochka.ru/live/25-req_offset_28000000-req_window_0-1k_v5.m3u8
@@ -5405,6 +5444,9 @@ https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Смотрим", Россия 24 International
 http://stream.smotrim.ru/hls/russia24_int/playlist_3.m3u8
 
+#EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Смотрим", Россия Культура HD
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+
 #EXTINF:-1 tvg-id="rtr-planeta-azia" tvg-logo="https://epg.iptvx.one/picons/rtr-planeta-azia.png" group-title="Смотрим", РТР-Планета HD (Азия)
 https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
 
@@ -6080,12 +6122,6 @@ https://centrfm.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Казахстан", Казахское Радио
 https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Непризнанные территории России", Абхазское Радио
-http://37.18.12.89:8000/
-
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Непризнанные территории России", Радио Харьков
-http://node1.craftradio.ru:8000/215_55AE795B
-
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="http://pic.rtbcdn.ru/user/3e/29/3e29fdeccaed03b6498a58f01f3ac3c0.jpeg" group-title="Новороссия", Play FM
 https://radio.play-fm.ru:8001/playfm
 
@@ -6359,7 +6395,7 @@ http://bookradio.hostingradio.ru:8069/fm
 #EXTINF:-1 tvg-id="radio-kp" tvg-logo="https://epg.iptvx.one/picons/radio-kp.png" group-title="Россия", Радио Комсомольская правда
 http://kpradio.hostingradio.ru:8000/128
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Радио Культура
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://dancemelody.ru/edd/cultura.webp" group-title="Россия", Радио Культура
 http://icecast.vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://iptvx.one/picons/radio-mayak.png" group-title="Россия", Радио Маяк
@@ -6442,3 +6478,4 @@ http://gpm.hostingradio.ru/gpm-humorfm495.aacp
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://top-radio.ru/assets/image/radio/180/radiounost.png" group-title="Россия", Юность
 http://icecast.vgtrk.cdnvideo.ru/unost_mp3_192kbps
+
