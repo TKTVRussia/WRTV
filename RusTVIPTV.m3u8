@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
 #EXTINF:-1 tvg-id="2na2" tvg-logo="https://epg.iptvx.one/picons/2na2.png" group-title="Mkpnet", 2х2
 https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 
