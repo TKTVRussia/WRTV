@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
+
 #EXTINF:-1 tvg-id="2na2" tvg-logo="https://epg.iptvx.one/picons/2na2.png" group-title="Mkpnet", 2х2
 https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 
@@ -230,6 +230,15 @@ https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=H_
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://pic.rutubelist.ru/video/2024-10-24/36/d5/36d551370ccf3a7fe75513dc2f956226.jpg" group-title="Rutube", AKC TV HD
 https://bl.rutube.ru/livestream/89e4d6310399df1d824f861e4b312b49/index.m3u8?s=7YyNimGcwlC97iLB5uDB5w&e=2083822205&scheme=https
 
+#EXTINF:-1 tvg-id="animal-planet-eu" tvg-logo="https://epg.iptvx.one/picons/animal-planet-eu.png" group-title="Rutube", Animal Planet HD
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=OtQeTINOJsjNQpK_HTWfZw&e=2095698345&scheme=https
+
+#EXTINF:-1 tvg-id="cartoon-network" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Rutube", Cartoon Network HD
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=2oTzk1BWdyzUBIPFky3iYg&e=2088776142&scheme=https
+
+#EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://epg.iptvx.one/picons/discovery-channel.png" group-title="Rutube", Discovery HD
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=NHfB_IBlgzXLdpTWtOM_Cw&e=2095699080&scheme=https
+
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://pic.rtbcdn.ru/video/2026-05-19/b2/a2/b2a282b910ba94c356505884308978ac.jpg" group-title="Rutube", Epic Media HD
 https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=ejq9WptLi-xHQUsbK9tDXg&e=2081697927&scheme=https
 
@@ -242,8 +251,17 @@ https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=1c
 #EXTINF:-1 tvg-id="no_epg_sport" tvg-logo="https://d5cee752-735c-4f96-83dd-45f85536c875.selstorage.ru/bucket2/media/broadcast/cover/photo_5404461244271946110_y_d2a1e23b_98819146_d443f011_96c47e14_26ea0363_318053.webp" group-title="Rutube", Fon TV HD
 https://bl.rutube.ru/livestream/73a6a9716be23b7683fb61b94f52729f/index.m3u8?s=BgpK7ljKD3Zei-PBHtHYMQ&e=2095698684&scheme=https
 
+#EXTINF:-1 tvg-id="fox" tvg-logo="https://epg.iptvx.one/picons/fox.png" group-title="Rutube", FX HD
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=dzTZrCfP9fKqXvSFxuFtBQ&e=2095698511&scheme=https
+
+#EXTINF:-1 tvg-id="foxlife" tvg-logo="https://epg.iptvx.one/picons/foxlife.png" group-title="Rutube", FX Life HD
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=889yIOPO9-4MW6svZ2WOVg&e=2095698545&scheme=https
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://pic.rtbcdn.ru/video/2025-02-17/bc/53/bc539df910aac0d7488fbdba3c45fe22.jpg" group-title="Rutube", HHQ TV HD
 https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=oK_3ut_zlDkP3J7p2hPAZA&e=2066519769&scheme=https
+
+#EXTINF:-1 tvg-id="id-xtra-eu" tvg-logo="https://epg.iptvx.one/picons/idxtra.png" group-title="Rutube", Investigation Discovery HD
+https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=xjpVOt1WTE6_y8HGwDCc5Q&e=2095698389&scheme=https
 
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-07/96/f6/96f650fff30d9be62d4401c564ec0372.jpg" group-title="Rutube", Mr. Bean Cartoon HD
 https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=x2-KvlIlDO7JTvW9rPHDVA&e=2066519767&scheme=https
@@ -251,8 +269,23 @@ https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=x2
 #EXTINF:-1 tvg-id="nano-tv" tvg-logo="https://epg.iptvx.one/picons/nano-tv.png" group-title="Rutube", Nano
 https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=Pkl1_smmyvWJKRjSlEuyNw&e=2069285052&scheme=https
 
+#EXTINF:-1 tvg-id="national-geographic" tvg-logo="https://epg.iptvx.one/picons/national-geographic.png" group-title="Rutube", National Geographic HD
+https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=vEvRdUGCyGio86iUY9jb0w&e=2092523774&scheme=https
+
+#EXTINF:-1 tvg-id="nat-geo-wild" tvg-logo="https://epg.iptvx.one/picons/nat-geo-wild.png" group-title="Rutube", National Geographic Wild HD
+https://bl.rutube.ru/livestream/c11af26c0ab831ce6c37a4888056479b/index.m3u8?s=CdxVObtzalort0WRm4t4lg&e=2095698308&scheme=https
+
+#EXTINF:-1 tvg-id="nickelodeon-ru" tvg-logo="https://epg.iptvx.one/picons/nickelodeon-ru.png" group-title="Rutube", Nickelodeon HD
+https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=lOpl4yJ7DKygBTEXFH12Gw&e=2095698222&scheme=https
+
 #EXTINF:-1 tvg-id="rutube-tv" tvg-logo="https://epg.iptvx.one/picons/rutube-tv.png" group-title="Rutube", Rutube TV HD
 https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=plPoA3SYXL-Yv9qMwkuk0Q&e=2072178973&scheme=https
+
+#EXTINF:-1 tvg-id="tlc" tvg-logo="https://epg.iptvx.one/picons/tlc.png" group-title="Rutube", TLC HD
+https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=UMkTEcXTDV5AcEJ2OiNo_A&e=2089930030&scheme=https
+
+#EXTINF:-1 tvg-id="travel-channel" tvg-logo="https://epg.iptvx.one/picons/travel-channel.png" group-title="Rutube", Travel Channel HD
+https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=1eaJJsmATSdlOf-iWwJz7g&e=2095698443&scheme=https
 
 #EXTINF:-1 tvg-id="viva-rus" tvg-logo="https://epg.iptvx.one/picons/viva-rus.png" group-title="Rutube", Viva Russia HD
 https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=ukRTbNnl8BzITeSiOIfGrQ&e=2095845385&scheme=https
@@ -3143,7 +3176,7 @@ https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="multimuzyka" tvg-logo="https://epg.iptvx.one/picons/multimuzyka.png" group-title="Детские телеканалы", Мультимузыка
 http://217.113.25.19:6333/play/a02l/index.m3u8
 
-#EXTINF:-1 tvg-id="o" tvg-logo="https://epg.iptvx.one/picons/o.png" group-title="Детские телеканалы", О!
+#EXTINF:-1 tvg-id="o_" tvg-logo="https://epg.iptvx.one/picons/o_.png" group-title="Детские телеканалы", О! HD
 https://tvset.xz666.duckdns.org/o/index.m3u8
 
 #EXTINF:-1 tvg-id="pingvin-lolo" tvg-logo="https://epg.iptvx.one/picons/pingvin-lolo.png" group-title="Детские телеканалы", Пингвин HD
