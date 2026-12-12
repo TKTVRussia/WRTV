@@ -62,9 +62,6 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Алжирские телеканалы", El Bilad TV HD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Алжирские телеканалы", El-Heddaf TV HD
-https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Алжирские телеканалы", Ennahar TV HD
 http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 
@@ -104,17 +101,8 @@ http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cnbc-europe.png" group-title="Американские телеканалы", CNBC-E HD
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 
-#EXTINF:-1 tvg-id="cnn" tvg-logo="https://epg.iptvx.one/picons/cnn.png" group-title="Американские телеканалы", CNN HD
-https://tvsen6.aynaott.com/cnn/index.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/disney-jr.png" group-title="Американские телеканалы", Disney Jr. USA
-https://directv-iptv-player.vercel.app/api/stream?url=http%3A%2F%2F212.5.144.156%3A8080%2Fdisneyjr%2Ftracks-v1a1%2Fmono.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Американские телеканалы", E! Entertainment USA HD
 http://23.237.104.106:8080/USA_E/index.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/fox-news-us.png" group-title="Американские телеканалы", Fox News Radio HD
-https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index_2692.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Американские телеканалы", Fox Weather HD
 https://247wlive.foxweather.com/stream/index_1280x720.m3u8
@@ -182,9 +170,6 @@ http://185.57.68.33:8091/255/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Армянские телеканалы", ArmToon TV HD
 http://185.57.68.33:8091/236/playlist.m3u8
 
-#EXTINF:-1 tvg-id="atv-armenia" tvg-logo="https://epg.iptvx.one/picons/atv-armenia.png" group-title="Армянские телеканалы", ATV HD
-http://91.205.196.7:8000/play/a00e
-
 #EXTINF:-1 tvg-id="atv-kinoman" tvg-logo="https://epg.iptvx.one/picons/atv-kinoman.png" group-title="Армянские телеканалы", ATV Kinoman HD
 http://91.205.196.7:8000/play/a02l
 
@@ -218,9 +203,6 @@ http://91.205.196.7:8000/play/a00h
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Армянские телеканалы", Lori TV
 http://91.205.196.7:8000/play/a00p
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Армянские телеканалы", Luys HD
-http://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Армянские телеканалы", New Armenia HD
 http://91.205.196.7:8000/play/a00j
 
@@ -230,17 +212,8 @@ http://91.205.196.7:8000/play/a00k
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Армянские телеканалы", Shant Gyumri
 http://91.205.196.7:8000/play/a00l
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Армянские телеканалы", Shant TV
-http://5.188.172.179/Shant/index.m3u8
-
 #EXTINF:-1 tvg-id="song-tv" tvg-logo="https://epg.iptvx.one/picons/song-tv-arm.png" group-title="Армянские телеканалы", Song TV Armenia HD
 http://91.205.196.7:8000/play/a01u
-
-#EXTINF:-1 tvg-id="song-tv" tvg-logo="https://epg.iptvx.one/picons/song-tv-arm.png" group-title="Армянские телеканалы", Song TV Armenia HD
-https://songtv.hls.iptvdc.com/web-armenia/hd/playlist.m3u8
-
-#EXTINF:-1 tvg-id="song-tv-ru" tvg-logo="https://epg.iptvx.one/picons/song-tv-ru.png" group-title="Армянские телеканалы", Song TV Россия HD
-https://songtv.hls.iptvdc.com/web-russia/hd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Армянские телеканалы", Syunik TV
 http://91.205.196.7:8000/play/a00d
@@ -275,17 +248,11 @@ http://213.91.179.28:8000/play/a0by
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Болгарские телеканалы", Cartoon Network Bulgaria
 http://213.91.179.28:8000/play/a08g
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Болгарские телеканалы", Cartoon Network Bulgaria
-http://78.108.244.134:8899/cn
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/boomerang.png" group-title="Болгарские телеканалы", Cartoonito Bulgaria
 http://213.91.179.28:8000/play/a0c7
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/disney-channel-pl.png" group-title="Болгарские телеканалы", Disney Channel Bulgaria
 http://213.91.179.28:8000/play/a059
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Болгарские телеканалы", EKids
-http://78.108.244.134:8899/ekids
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/euronews.png" group-title="Болгарские телеканалы", Euronews Bulgaria
 http://213.91.179.28:8000/play/a05e
@@ -298,9 +265,6 @@ http://213.91.179.28:8000/play/a066
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/filmbox-ru.png" group-title="Болгарские телеканалы", FilmBox+ One Bulgaria
 http://213.91.179.28:8000/play/a06i
-
-#EXTINF:-1 tvg-id="filmbox-ru" tvg-logo="https://epg.iptvx.one/picons/filmbox-ru.png" group-title="Болгарские телеканалы", FilmBox+ One Bulgaria
-http://151.237.83.99:5500/FilmBox
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/h2.png" group-title="Болгарские телеканалы", History 2 Bulgaria HD
 http://213.91.179.28:8000/play/a03r
@@ -368,9 +332,6 @@ https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Грузинские телеканалы", Business Media Georgia HD
 https://tv.nucast.tv/lb/ge/bmg/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Грузинские телеканалы", Ertsulovneba HD
-https://stream.sstv.ge/live/sstv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Грузинские телеканалы", Formula TV HD
 https://tv.cdn.xsg.ge/c4635/TVFormula/tracks-v1a1/index.m3u8
 
@@ -392,8 +353,83 @@ https://livestream.palitra.ge/hls/palitratv/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Грузинские телеканалы", Rioni TV HD
 https://video.rionitv.com/hls/live/rioni.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", 5Gold HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", 5Live HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", 5Max HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", 5Sport 4K HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", 5Sport HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", 5Sport Plus HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", 5Stars HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Arutz HaYeladim HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Channel 13 HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Channel 16 HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Economy Channel HD
+https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Foody HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Junior HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Keshet 12 HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Knesset Channel HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Makan 33 HD
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Music IL HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Now 14 HD
+https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", One HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", One 2 HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", One Doco HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", One Edge HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Ran TV HD
 https://streaminglive.co.il:3730/live/raniamranilive.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", The Israeli Network
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Viva Istanbul HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Израильские телеканалы", Viva Telenovelas HD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 10 TV HD
 https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
@@ -403,9 +439,6 @@ https://dash2.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 3Sat HD
 https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 7X Music HD
-https://stream.e2is.in/hls/7xMusic.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 88 Stereo HD
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
@@ -449,6 +482,9 @@ https://secured.albportal.net:2083/AlbKanaleMusicTv/index.m3u8
 #EXTINF:-1 tvg-id="Dummy" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Aleph News HD (Румыния)
 https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", AlternaTV HD
+https://tv.alterna.ar/web/live.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/amc.png" group-title="Иностранные телеканалы", AMC HD (Венгрия)
 http://88.212.7.14/live/amc_hun/index.m3u8
 
@@ -488,6 +524,12 @@ https://mumt06.tangotv.in/qYyB8fXVANJANTV/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Anjan TV HD (Индия)
 https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Antik Info TV HD
+https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Arena Sport 1 HD
+http://88.212.15.50/live/test_arenasport/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Arte Germany HD
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
 
@@ -499,6 +541,12 @@ http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 
 #EXTINF:-1 tvg-id="bbc" tvg-logo="https://epg.iptvx.one/picons/bbc.png" group-title="Иностранные телеканалы", BBC News HD
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Benin TV Junior HD
+https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Benin TV Junior HD
+https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Big Buck Bunny (Нидерланды)
 https://video1.getstreamhosting.com:1936/8006/8006/playlist.m3u8
@@ -521,8 +569,14 @@ http://glorystarplus.tv/BogBlagTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Bollywood Classic (Румыния)
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Canal 12 Metro TV HD
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Canal 38 HD
 https://cdn.live.br1.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Canal 9 Link HD
+https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_sport" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Canal Motor HD
 https://digicom.hls.iptvdc.com/canalmotor/tracks-v1a1/mono.m3u8
@@ -532,6 +586,9 @@ https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_sport" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Canal Motor HD
 https://digicom.hls.iptvdc.com/motorstv/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Caras TV HD
+https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Иностранные телеканалы", Cartoon Network HD (Пакистан)
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
@@ -547,6 +604,9 @@ https://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/boomerang.png" group-title="Иностранные телеканалы", Cartoonito HD (Чехия)
 http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Chithiram
+https://cdn.pishow.tv/ott/live/1243/master.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", CNN Prima News HD
 http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
@@ -584,9 +644,6 @@ http://88.212.15.50/live/test_disney/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/disney-jr.png" group-title="Иностранные телеканалы", Disney Jr. (Чехия)
 http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Disney TV (Германия)
-https://s6.hopslan.com/disneyX/index.m3u8
-
 #EXTINF:-1 tvg-id="ducktv" tvg-logo="https://epg.iptvx.one/picons/ducktv.png" group-title="Иностранные телеканалы", Duck TV HD
 https://dash3.antik.sk/live/duck_tv/index.m3u8
 
@@ -613,6 +670,9 @@ https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
 
 #EXTINF:-1 tvg-id="english-club-tv" tvg-logo="https://epg.iptvx.one/picons/english-club-tv.png" group-title="Иностранные телеканалы", English Club TV HD
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Extra ProNews
+http://62.1.176.18:8888/extra/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/eurosport1.png" group-title="Иностранные телеканалы", Eurosport 1 HD (Венгрия)
 http://88.212.7.14/live/esp1_hun/index.m3u8
@@ -686,6 +746,9 @@ https://pistream.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="cnl-eu" tvg-logo="https://epg.iptvx.one/picons/cnl-eu.png" group-title="Иностранные телеканалы", GNC HD (Европа)
 https://live-gnctv.cdnvideo.ru/gnctv_hls_tcode/gnctv_tc1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", HAHA TV HD
+https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/hgtv.png" group-title="Иностранные телеканалы", HGTV HD (Чехия)
 http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
 
@@ -731,6 +794,9 @@ http://88.212.7.10/live/test_jednotka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/jimjam.png" group-title="Иностранные телеканалы", JimJam (Венгрия)
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Kechnec TV HD
+http://88.212.7.14/live/test_kechnec_avc_25p/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Kika HD
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
 
@@ -751,6 +817,9 @@ http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", La Chilena TV HD
 https://vdochile.com:3134/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", LAMIL35 TV HD
+https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Life TV
 http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
@@ -775,6 +844,12 @@ http://88.212.15.50/live/test_lovenature/playlist.m3u8
 
 #EXTINF:-1 tvg-id="love-nature-4k" tvg-logo="https://epg.iptvx.one/picons/love-nature-4k.png" group-title="Иностранные телеканалы", Love Nature UHD (Чехия)
 http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Markiza HD (+1)
+http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Medya Haber
+http://41.205.93.154/LA-UNE/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Meteonews HD
 https://streaming.meteonews.net/hls/stream.m3u8
@@ -842,23 +917,35 @@ http://88.212.15.50/live/test_nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/nicktoons.png" group-title="Иностранные телеканалы", Nicktoons HD (Венгрия)
 http://88.212.7.14/live/nicktoons_hungary/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Now 90s
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Nos Isla TV HD
+https://cdn01.setar.aw/Canal23/canal23/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Now 90s and 00s
 http://mains.services/live/0228902066/tc674KJ3du/c365fe14-2b94-47df-b40b-3c2cd47f8f43.m3u
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Placid HD
 https://toy.vcdn.fyi/placid/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Pooya TV
-https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Pooya TV HD
 https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="red-bull-tv" tvg-logo="https://epg.iptvx.one/picons/red-bull-tv.png" group-title="Иностранные телеканалы", Red Bull TV
-http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Prima Cool SK HD
+http://88.212.15.50/live/prima_cool_avc_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="red-bull-tv" tvg-logo="https://epg.iptvx.one/picons/red-bull-tv.png" group-title="Иностранные телеканалы", Red Bull TV HD
-http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Prima Krimi SK HD
+http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Prima Love SK HD
+http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Prima SK HD
+http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Radio Yguazu TV HD
+https://edge.enhdtv.com/radioiguazutv/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Regio TV HD
+https://dash2.antik.sk/live/test_regio_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Retro Crush HD
 https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
@@ -926,26 +1013,29 @@ https://j78dp346yq5r-hls-live.5centscdn.com/safari/live.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Safari TV HD (Индия)
 https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Show Plus TV HD
+https://rtmp.showplus.tv/hls/myshow.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Sixx HD
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Dummy" tvg-logo="https://epg.iptvx.one/picons/sky-news-uk.png" group-title="Иностранные телеканалы", Sky News Arabia HD
-https://stream.skynewsarabia.com/hls/sna_720.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sky-news-uk.png" group-title="Иностранные телеканалы", Sky News Arabia HD (Portrait)
-https://stream.skynewsarabia.com/vertical/vertical.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sky-news-uk.png" group-title="Иностранные телеканалы", Sky News Extra 1 HD
-https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sky-news-uk.png" group-title="Иностранные телеканалы", Sky News Extra 2 HD
-https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sky-news-uk.png" group-title="Иностранные телеканалы", Sky News Extra 3 HD
-https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Spacetoon Arabic
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Spektrum Home HD
+http://88.212.15.50/live/test_home_hevc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Sport HD
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Star Channel Greece HD
+http://livestar.siliconweb.com/starvod/star4/star4.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Star Channel International Greece HD
+https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Star Channel International Greece HD
+https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
 
 #EXTINF:-1 tvg-id="star-cinema-eu" tvg-logo="https://epg.iptvx.one/picons/star-cinema-eu.png" group-title="Иностранные телеканалы", Star Cinema HD (Европа)
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
@@ -965,20 +1055,38 @@ https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Telegold (Германия)
 https://telegold.iptv-playoutcenter.de/telegold/telegold-sat1/chunks.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tlc.png" group-title="Иностранные телеканалы", TLC (Германия)
-https://wer.hopslan.com/tlcX/index.m3u8
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Televízia Central
+https://arenasportslovakia.ddns.net/hls/cetv2.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tlc.png" group-title="Иностранные телеканалы", TLC HD (Финляндия)
-https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Televízia Central HD
+https://dash4.antik.sk/live/test_central/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Televízia Dolný Kubín HD
+https://5ca49f2417d90.streamlock.net/live/dolnykubin1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Televizia Mocenok HD
+https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Televízia Osem
+http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Televízia Osem HD
+https://dash3.antik.sk/live/test_osem/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tlc.png" group-title="Иностранные телеканалы", TLC HD (Чехия)
 http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Torino TV HD
+https://edge.enhdtv.com/8220/index.m3u8
 
 #EXTINF:-1 tvg-id="trace-sport-stars" tvg-logo="https://epg.iptvx.one/picons/trace-sport-stars.png" group-title="Иностранные телеканалы", Trace Sport Stars HD
 https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/travel-channel.png" group-title="Иностранные телеканалы", Travel Channel HD (Чехия)
 http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Turbo TV HD
+https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tv-brics.png" group-title="Иностранные телеканалы", TV BRICS HD (China)
 http://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
@@ -995,8 +1103,38 @@ http://porbrics.mediacdn.ru/cdn/brics/portuguese/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Cafe
 https://srv5.zcast.com.br/tvcafe/tvcafe/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Liptov HD
+http://95.105.255.137:1935/tvturiec/tvliptov.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV LocAll HD
+https://dash3.antik.sk/live/test_locall/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Lux HD
+https://stream.tvlux.sk/luxtv/luxtv-livestream/chunklist_w617812057.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Mistral HD
+https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Nitricka HD
+https://dash4.antik.sk/live/test_nitricka/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Nova HD
+https://stream.agatin.hr:3727/live/tvnovalive.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Nové Zámky HD
+https://dash2.antik.sk/live/test_nove_zamky/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Panorama HD
+https://public.live.rebit.tv/live/20750f0b-e12d-4915-a4c3-47c5db9ccbf6/main.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Plus Suceava
 http://85.186.146.34:8080
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Povazie HD
+https://dash3.antik.sk/live/test_povazie/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Romana HD
+http://88.212.7.11/live/test_tv_romana_web_player/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV Ružinov HD
 http://lb.streaming.sk/tvruzinov/stream/playlist.m3u8
@@ -1007,14 +1145,29 @@ http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV2 Kids (Венгрия)
 http://88.212.7.14/live/tv2_kids/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TV9 HD
+https://dash4.antik.sk/live/test_tv9/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TVOKids HD
+https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+
 #EXTINF:-1 tvg-id="tv-rus" tvg-logo="https://epg.iptvx.one/picons/tv-rus.png" group-title="Иностранные телеканалы", TVRUS
 http://213.91.179.28:8000/play/a082
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Unifranz HD
+https://edge.enhdtv.com/8192/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Unifranz HD
+https://live.enhdtv.com:8081/8192/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Unique TV
 https://fta.ektv.in/live/688/master.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Unique TV HD
 https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Vergina TV HD
+https://verginanews.gr:8443/hls_live/stream1.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/epik-drama.png" group-title="Иностранные телеканалы", Viasat Epic Drama HD (Чехия)
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
@@ -1030,9 +1183,6 @@ http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Videonovara HD
 https://ed04.top-ix.org/avtvlive/videonovara/streaming/playlist.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Vidusdaugavas Televīzija
-https://straume.vdtv.lv/vdtv2/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Vizion Plus HD
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
@@ -1058,6 +1208,12 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Xtrema Terror HD
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Zapadoslovenska TV HD
+https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", ZB Cartoon HD
+https://server.zillarbarta.com/zbcatun/video.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", ZDF HD
 https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
 
@@ -1081,6 +1237,15 @@ https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 
 #EXTINF:-1 tvg-id="nastoyaschee-vremia" tvg-logo="https://epg.iptvx.one/picons/nastoyaschee-vremia.png" group-title="Иностранные телеканалы", Настоящее время HD [иноагент РФ]
 https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Итальянские телеканалы", 7 Gold HD
+https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Итальянские телеканалы", Boing Italy HD
+https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Итальянские телеканалы", Canale 5 HD
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/boomerang.png" group-title="Итальянские телеканалы", Cartoonito Italy HD
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
@@ -1148,23 +1313,11 @@ https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", Classic Cinema
 https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", Cooking Panda HD
-https://stream.ads.ottera.tv/cl/261208dcbnocj28rfc73a0fpmg/1280x720_2300000_0_f.m3u8?i=475_165
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", Cooking Panda HD
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=165
-
-#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", Galxy TV HD
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", El Chavo TV HD
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://epg.iptvx.one/picons/star-cinema.png" group-title="Кинозалы", Star Cinema HD
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
-
-#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", TG Junior HD
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=34
-
-#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", TG Sparkle Power HD
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=35
 
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://i.pinimg.com/474x/f7/42/b2/f742b2c6fd62b691d11a7db144041ad2.jpg" group-title="Кинозалы", Tom and Jerry HD
 https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
@@ -1286,11 +1439,80 @@ http://146.120.213.172:8086/0.m3u8
 #EXTINF:-1 tvg-id="tv15-kg" tvg-logo="https://epg.iptvx.one/picons/tv15-kg.png" group-title="Киргизские телеканалы", TV15 HD
 http://213.109.64.248:8086/0.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", Ando TV
+http://play.kankanlive.com/live/1711956137852982.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", Anhui TV HD
+https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", Baicheng TV
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV1 HD
+http://74.91.26.218:82/live/cctv1hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV1 HD
+http://69.30.245.50/live/cctv1.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV10 HD
 https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV10 HD
+http://74.91.26.218:82/live/cctv10hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV11 HD
+http://74.91.26.218:82/live/cctv11hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV12 HD
+http://74.91.26.218:82/live/cctv12hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV13 HD
+http://74.91.26.218:82/live/cctv13hd.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV14 HD
 https://cdn4.skygo.mn/live/disk1/CCTV-14/HLSv3-FTA/CCTV-14.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV14 HD
+http://74.91.26.218:82/live/cctv14hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV15 HD
+http://74.91.26.218:82/live/cctv15hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV17 HD
+http://74.91.26.218:82/live/cctv17hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV2 HD
+http://74.91.26.218:82/live/cctv2hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV3 HD
+http://74.91.26.218:82/live/cctv3hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV4 America
+https://cdnbarinas.tvzamora.com/cctv/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV4 Asia HD
+http://74.91.26.218:82/live/cctv4hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV4 Europe HD
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV4 Europe HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV6 HD
+http://69.30.245.50/live/cctv6.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV6 HD
+http://198.204.240.250:82/live/cctv6.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV7 HD
+http://74.91.26.218:82/live/cctv7hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV8 HD
+http://74.91.26.218:82/live/cctv8hd.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", CCTV8K HD
+http://192.151.150.154/live/cctv8k.m3u8
 
 #EXTINF:-1 tvg-id="cgtn" tvg-logo="https://epg.iptvx.one/picons/cgtn.png" group-title="Китайские телеканалы", CGTN HD
 https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
@@ -1315,6 +1537,15 @@ https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFX
 
 #EXTINF:-1 tvg-id="cctv-ru" tvg-logo="https://epg.iptvx.one/picons/cctv-ru.png" group-title="Китайские телеканалы", CGTN-Русский HD
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", Lanzhou Comprehensive News Channel HD
+https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", Lanzhou Culture & Tourism Channel HD
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Китайские телеканалы", Hunan Entertainment Channel HD
+http://192.151.150.154/live/hnyl.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Adult Swim (Латинская Америка)
 http://181.119.215.61:8000/play/a05v/index.m3u8
@@ -1341,9 +1572,6 @@ http://168.228.44.241:9997/play/a07u/index.m3u8
 http://168.196.127.137:6001/play/a06j/index.m3u8
 
 #EXTINF:-1 tvg-id="baby-tv" tvg-logo="https://epg.iptvx.one/picons/baby-tv.png" group-title="Латиноамериканские телеканалы", Baby TV (Латинская Америка)
-http://138.121.15.230:9002/BABY-TV/index.m3u8
-
-#EXTINF:-1 tvg-id="baby-tv" tvg-logo="https://epg.iptvx.one/picons/baby-tv.png" group-title="Латиноамериканские телеканалы", Baby TV (Латинская Америка)
 http://181.78.12.119:16123/play/ch01/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Латиноамериканские телеканалы", Cartoon Network (Латинская Америка)
@@ -1356,16 +1584,31 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 http://158.172.217.18:8000/play/a03a/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Латиноамериканские телеканалы", Cartoon Network (Латинская Америка)
-https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Латиноамериканские телеканалы", Cartoon Network HD (Латинская Америка)
 http://181.119.215.61:8000/play/a0l0/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Латиноамериканские телеканалы", Cartoon Network HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/boomerang.png" group-title="Латиноамериканские телеканалы", Cartoonito (Латинская Америка)
 http://181.119.215.61:8000/play/a0g0/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/boomerang.png" group-title="Латиноамериканские телеканалы", Cartoonito (Латинская Америка)
 http://181.119.215.61:8000/play/a052/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/boomerang.png" group-title="Латиноамериканские телеканалы", Cartoonito HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Cinecanal HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Cinecanal HD (Латинская Америка)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://iptvx.one/picons/comedy-central-pl.png" group-title="Латиноамериканские телеканалы", Comedy Central HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/discovery-channel.png" group-title="Латиноамериканские телеканалы", Discovery (Латинская Америка)
 http://45.171.64.30:6060/play/a032/index.m3u8
@@ -1374,7 +1617,7 @@ http://45.171.64.30:6060/play/a032/index.m3u8
 http://181.119.215.61:8000/play/a0kn/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/discovery-channel.png" group-title="Латиноамериканские телеканалы", Discovery HD (Латинская Америка)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Discovery Home & Health HD (Латинская Америка)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
@@ -1384,6 +1627,9 @@ http://181.119.215.61:8000/play/a03l/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Discovery Kids HD (Латинская Америка)
 http://181.224.200.5:2277/play/a00o/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Discovery Kids HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Discovery Theather HD (Латинская Америка)
 http://181.119.215.61:8000/play/a0hv/index.m3u8
@@ -1415,20 +1661,59 @@ http://190.14.10.19:16000/play/a02d/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/disney-jr.png" group-title="Латиноамериканские телеканалы", Disney Jr. (Латинская Америка)
 http://181.119.215.61:8000/play/a0g1/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/disney-jr.png" group-title="Латиноамериканские телеканалы", Disney Jr. HD (Латинская Америка)
-http://181.78.14.26:4000/play/a073/index.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", E! Entertainment HD (Латинская Америка)
 http://181.119.215.61:8000/play/a0gr/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", E! Entertainment HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/food-network-eu.png" group-title="Латиноамериканские телеканалы", Food Network HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/food_network/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/hgtv.png" group-title="Латиноамериканские телеканалы", HGTV HD (Латинская Америка)
+https://streaming.onnethn.com/HGTV/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/hgtv.png" group-title="Латиноамериканские телеканалы", HGTV HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/h2.png" group-title="Латиноамериканские телеканалы", History 2 HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/history2/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/idxtra.png" group-title="Латиноамериканские телеканалы", Investigation Discovery HD (Латинская Америка)
 http://181.119.215.61:8000/play/a07y/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Lifetime HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/lifetime/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/mtv-europe.png" group-title="Латиноамериканские телеканалы", MTV HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/mtv/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/mtv-europe.png" group-title="Латиноамериканские телеканалы", MTV HD (Латинская Америка)
+https://streaming.onnethn.com/MTV/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/nick-jr.png" group-title="Латиноамериканские телеканалы", Nick Jr. HD (Латинская Америка)
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/nick-jr.png" group-title="Латиноамериканские телеканалы", Nick Jr. HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/nickjr/index.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/nickelodeon-ru.png" group-title="Латиноамериканские телеканалы", Nickelodeon (Латинская Америка)
 http://181.78.79.131:8000/play/a0qm
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/nickelodeon-ru.png" group-title="Латиноамериканские телеканалы", Nickelodeon HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Studio Universal HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tlc.png" group-title="Латиноамериканские телеканалы", TLC HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/tlc/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", TNT HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", TNT Series HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tooncast_logo.svg/500px-Tooncast_logo.svg.png" group-title="Латиноамериканские телеканалы", Tooncast (Латинская Америка)
 http://190.61.42.218:9000/play/a06i/index.m3u8
@@ -1448,8 +1733,17 @@ https://streaming.onnethn.com/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tooncast_logo.svg/500px-Tooncast_logo.svg.png" group-title="Латиноамериканские телеканалы", Tooncast HD (Латинская Америка)
 http://170.83.16.50/TOONCAST/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tooncast_logo.svg/500px-Tooncast_logo.svg.png" group-title="Латиноамериканские телеканалы", Tooncast HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/tooncast/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Universal TV HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", USA Network HD (Латинская Америка)
 http://138.121.15.230:9002/USA/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Латиноамериканские телеканалы", Warner TV HD (Латинская Америка)
+https://cdnbarinas.tvzamora.com/warner/index.m3u8
 
 #EXTINF:-1 tvg-id="4fun-dance" tvg-logo="https://epg.iptvx.one/picons/4fun-dance.png" group-title="Польские телеканалы", 4Fun Dance
 http://mains.services/live/0228902066/tc674KJ3du/a8d19b65-7fab-4e48-9b91-46a325ae3adf.m3u
@@ -1492,6 +1786,9 @@ http://92.114.85.87:8008/play/a00a/index.m3u8
 
 #EXTINF:-1 tvg-id="fx-pl" tvg-logo="https://epg.iptvx.one/picons/fx-pl.png" group-title="Польские телеканалы", FX Poland HD
 http://92.114.85.87:8015/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="jimjam-pl" tvg-logo="https://epg.iptvx.one/picons/jimjam-pl.png" group-title="Польские телеканалы", JimJam Polsat
+http://185.227.34.179:8080/jimjam/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/nickelodeon-ru.png" group-title="Польские телеканалы", Nickelodeon Poland
 http://92.114.85.87:8013/play/a005/index.m3u8
@@ -1628,9 +1925,6 @@ http://41.205.93.154/BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", C Star HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", Canal J HD
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", Canal+ HD
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
 
@@ -1643,9 +1937,6 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%
 #EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", CNews HD
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", Comedie+ HD
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://iptvx.one/picons/comedy-central-pl.png" group-title="Французские телеканалы", Comedy Central France HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
 
@@ -1655,14 +1946,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/pla
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", Crime District
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/disney-channel-pl.png" group-title="Французские телеканалы", Disney Channel France HD
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
-
 #EXTINF:-1 tvg-id="euronews-en" tvg-logo="https://epg.iptvx.one/picons/euronews-en.png" group-title="Французские телеканалы", Euronews English HD
 https://dash4.antik.sk/live/test_euronews/playlist.m3u8
-
-#EXTINF:-1 tvg-id="euronews-en" tvg-logo="https://epg.iptvx.one/picons/euronews-en.png" group-title="Французские телеканалы", Euronews English HD
-https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="euronews-en" tvg-logo="https://epg.iptvx.one/picons/euronews-en.png" group-title="Французские телеканалы", Euronews English HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
@@ -1675,9 +1960,6 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/euronews-en.png" group-title="Французские телеканалы", Euronews Greek HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/euronews-en.png" group-title="Французские телеканалы", Euronews Hungarian HD
-https://budapest-cache-1.antik.sk/live/test_euronews_hu_1200_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/euronews-en.png" group-title="Французские телеканалы", Euronews Hungarian HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
@@ -1702,9 +1984,6 @@ https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8
 
 #EXTINF:-1 tvg-id="france24-en" tvg-logo="https://epg.iptvx.one/picons/france24.png" group-title="Французские телеканалы", France 24 English HD
 https://mumbai-edge.smartplaytv.in/france24/index.m3u8
-
-#EXTINF:-1 tvg-id="france24-fr" tvg-logo="https://epg.iptvx.one/picons/france24.png" group-title="Французские телеканалы", France 24 Francais
-https://freem3u.xyz/api/live/play.m3u8?vid=10007
 
 #EXTINF:-1 tvg-id="france24-fr" tvg-logo="https://epg.iptvx.one/picons/france24.png" group-title="Французские телеканалы", France 24 Francais HD
 http://170.83.16.50/FRANCE_24/index.m3u8
@@ -1826,9 +2105,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", TMC HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", TMC HD
-http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", Toute lHistoire HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
 
@@ -1864,12 +2140,6 @@ http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/mtv-europe.png" group-title="Японские телеканалы", MTV Japan HD
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Японские телеканалы", QVC HD
-https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Японские телеканалы", Shop Channel HD
-https://stream3.shopch.jp/HLS/master.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Японские телеканалы", Weathernews HD
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
