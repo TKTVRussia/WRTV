@@ -4217,6 +4217,9 @@ http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 tvg-id="ru-tv" tvg-logo="https://epg.iptvx.one/picons/ru-tv.png" group-title="Музыкальные телеканалы", РУ ТВ HD
 http://85.117.61.84/rutv/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://rutvkids.ru/brand/logo-kids.png" group-title="Музыкальные телеканалы", РУ ТВ Кидс
+https://rutvkids.ru/live/efir/main_stream.m3u8
+
 #EXTINF:-1 tvg-id="radio-strana-fm-tv" tvg-logo="https://epg.iptvx.one/picons/radio-strana-fm-tv.png" group-title="Музыкальные телеканалы", Страна ТВ HD
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 
