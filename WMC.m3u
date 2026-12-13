@@ -1715,6 +1715,9 @@ http://85.117.61.84/zoo/index.m3u8
 #EXTINF:-1 tvg-id="zoopark" tvg-logo="https://epg.iptvx.one/picons/zoopark.png" group-title="Познавательные телеканалы", Зоопарк
 http://176.113.48.221:8986/145
 
+#EXTINF:-1 tvg-id="zootv" tvg-logo="https://epg.iptvx.one/picons/zootv.png" group-title="Познавательные телеканалы", Зоо ТВ
+https://tvset.xz666.duckdns.org/zoo_tv/index.m3u8
+
 #EXTINF:-1 tvg-id="istoria" tvg-logo="https://epg.iptvx.one/picons/istoria.png" group-title="Познавательные телеканалы", История
 http://185.46.16.239:8000/Istoriya
 
