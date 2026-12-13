@@ -662,6 +662,9 @@ https://dash3.antik.sk/live/duck_tv/index.m3u8
 #EXTINF:-1 tvg-id="ducktv-plus" tvg-logo="https://epg.iptvx.one/picons/ducktv-plus.png" group-title="Детские телеканалы", Duck TV Plus HD
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
 
+#EXTINF:-1 tvg-id="familyjam" tvg-logo="https://epg.iptvx.one/picons/familyjam.png" group-title="Фильмовые и сериальные телеканалы", FamilyJam HD
+http://88.218.242.237:8001/FamilyJam_HD
+
 #EXTINF:-1 tvg-id="gulli-girl" tvg-logo="https://epg.iptvx.one/picons/gulli-girl.png" group-title="Детские телеканалы", Gulli Girl
 https://tvset.xz666.duckdns.org/gulli/index.m3u8
 
