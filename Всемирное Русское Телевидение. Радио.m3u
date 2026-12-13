@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Абхазия", Абхазское Радио
 http://37.18.12.89:8000/
 
@@ -113,6 +113,9 @@ http://tntradio.hostingradio.ru:8027/hhr256.mp3
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://pic.rutubelist.ru/user/37/bd/37bde787b4d831443fb3a27e9c3a630b.jpg" group-title="Россия", Like FM
 http://gpm.hostingradio.ru/gpm-likefm495.aacp
 
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://myradio24.com/users/78084/logo.jpg" group-title="Россия", Love Hits
+https://myradio24.org/78084
+
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/2/23/Love_radio_logo.png/170px-Love_radio_logo.png" group-title="Россия", Love Radio
 http://vmg33.ru:8000/lovemskmain
 
@@ -196,6 +199,9 @@ http://89.251.159.37:8080/hls/kitapfm.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://www.prfm.ru/logo/kommersant-fm-130.jpg" group-title="Россия", Коммерсантъ FM
 http://kommersant77.hostingradio.ru:8016/kommersant128.mp3
+
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://radiopotok.ru/f/station/512/2662.png" group-title="Россия", Морская волна
+https://listen7.myradio24.com/39338
 
 #EXTINF:-1 tvg-id="nika-fm" tvg-logo="https://epg.iptvx.one/picons/nika-fm.png" group-title="Россия", Ника FM (Калуга)
 http://radio.nikatv.ru/;.mp4
