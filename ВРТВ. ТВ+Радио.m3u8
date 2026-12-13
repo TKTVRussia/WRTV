@@ -6338,6 +6338,9 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 tvg-id="viju-tv1000-romantica" tvg-logo="https://epg.iptvx.one/picons/viju-tv1000-romantica.png" group-title="Фильмовые и сериальные телеканалы", viju TV1000 romantica
 http://58.147.140.106:8000/play/a0ia/index.m3u8
 
+#EXTINF:-1 tvg-id="viju-tv1000-romantica" tvg-logo="https://epg.iptvx.one/picons/viju-tv1000-romantica.png" group-title="Фильмовые и сериальные телеканалы", viju TV1000 romantica
+http://58.147.140.106:8000/play/a0ia/index.m3u8
+
 #EXTINF:-1 tvg-id="viju-tv1000-novella" tvg-logo="https://epg.iptvx.one/picons/viju-tv1000-novella.png" group-title="Фильмовые и сериальные телеканалы", viju TV1000 новелла
 http://58.147.140.106:8000/play/a0hd/index.m3u8
 
