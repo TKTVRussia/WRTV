@@ -6329,6 +6329,12 @@ http://217.113.25.19:6333/play/a01m/index.m3u8
 #EXTINF:-1 tvg-id="amedia2" tvg-logo="https://epg.iptvx.one/picons/amedia2.png" group-title="Фильмовые и сериальные телеканалы", Amedia 2
 http://176.113.48.221:8986/128
 
+#EXTINF:-1 tvg-id="amedia-hit" tvg-logo="https://epg.iptvx.one/picons/amedia-hit.png" group-title="Фильмовые и сериальные телеканалы", Amedia Hit
+http:\\85.117.61.97:8000\play\a015\index.m3u8
+
+#EXTINF:-1 tvg-id="amedia-premium" tvg-logo="https://epg.iptvx.one/picons/amedia-premium.png" group-title="Фильмовые и сериальные телеканалы", Amedia Premium
+http://85.117.61.97:8000/play/a013/index.m3u8
+
 #EXTINF:-1 tvg-id="sony-turbo" tvg-logo="https://epg.iptvx.one/picons/sony-turbo.png" group-title="Фильмовые и сериальные телеканалы", Black
 http://176.113.48.221:8986/123
 
