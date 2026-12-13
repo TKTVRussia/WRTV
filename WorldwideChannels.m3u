@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Saima Telecom", 7 канал HD
 https://kgtv.online/live/7_kanal/0.m3u8
 
