@@ -662,7 +662,7 @@ https://dash3.antik.sk/live/duck_tv/index.m3u8
 #EXTINF:-1 tvg-id="ducktv-plus" tvg-logo="https://epg.iptvx.one/picons/ducktv-plus.png" group-title="Детские телеканалы", Duck TV Plus HD
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
 
-#EXTINF:-1 tvg-id="familyjam" tvg-logo="https://epg.iptvx.one/picons/familyjam.png" group-title="Фильмовые и сериальные телеканалы", FamilyJam HD
+#EXTINF:-1 tvg-id="familyjam" tvg-logo="https://epg.iptvx.one/picons/familyjam.png" group-title="Детские телеканалы", FamilyJam HD
 http://88.218.242.237:8001/FamilyJam_HD
 
 #EXTINF:-1 tvg-id="gulli-girl" tvg-logo="https://epg.iptvx.one/picons/gulli-girl.png" group-title="Детские телеканалы", Gulli Girl
@@ -1529,6 +1529,9 @@ http://91.205.196.7:8000/play/a00c
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Общероссийские эфирные телеканалы", ТВ Центр
 http://5.188.221.43:8080/play/tv-centr
 
+#EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Общероссийские эфирные телеканалы", ТВ Центр
+https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
+
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Общероссийские эфирные телеканалы", ТВЦ
 http://31.131.141.195:8000/play/1100/index.m3u8
 
@@ -1583,11 +1586,11 @@ http://s1.tv-nano.com/Nano_rec/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="nano-hd" tvg-logo="https://epg.iptvx.one/picons/nano-hd.png" group-title="Познавательные телеканалы", Nano HD
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="rtg-int" tvg-logo="https://epg.iptvx.one/picons/rtg-int.png" group-title="Познавательные телеканалы", RTG International
-http://213.91.179.28:8000/play/a0bw
-
 #EXTINF:-1 tvg-id="rtg-hd" tvg-logo="https://epg.iptvx.one/picons/rtg-hd.png" group-title="Познавательные телеканалы", RTG HD
 https://tvset.xz666.duckdns.org/rtghd/video.m3u8
+
+#EXTINF:-1 tvg-id="rtg-int" tvg-logo="https://epg.iptvx.one/picons/rtg-int.png" group-title="Познавательные телеканалы", RTG International
+http://213.91.179.28:8000/play/a0bw
 
 #EXTINF:-1 tvg-id="rtg-tv" tvg-logo="https://epg.iptvx.one/picons/rtg-tv.png" group-title="Познавательные телеканалы", RTG TV
 http://176.113.48.221:8986/104
@@ -2681,6 +2684,12 @@ http://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="pervy-yaroslavsky" tvg-logo="https://epg.iptvx.one/picons/pervy-yaroslavsky.png" group-title="Российские региональные телеканалы", ЯПервый HD (Ярославль)
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://logo-teka.com/wp-content/uploads/2025/09/vesti-icon-logo.png" group-title="Смотрим", Vesti Test
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_3.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://logo-teka.com/wp-content/uploads/2025/09/vesti-icon-logo.png" group-title="Смотрим", Vesti Test HD
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+
 #EXTINF:-1 tvg-id="arktika-24" tvg-logo="https://epg.iptvx.one/picons/arktika-24.png" group-title="Смотрим", Арктика 24 HD (Архангельск)
 https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
 
@@ -2774,11 +2783,17 @@ http://stream.smotrim.ru/hls/russia1_plus9/playlist_5.m3u8
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Смотрим", Россия 24
 http://stream.smotrim.ru/hls/russia_24/playlist_3.m3u8
 
+#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Смотрим", Россия 24
+https://stream.smotrim.ru/hls2/russia24_hd/playlist_3.m3u8
+
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Смотрим", Россия 24 HD
 https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Смотрим", Россия 24 HD
 https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
+
+#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Смотрим", Россия 24 HD
+https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
 
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Смотрим", Россия 24 International
 http://stream.smotrim.ru/hls/russia24_int/playlist_3.m3u8
@@ -3421,3 +3436,4 @@ http://176.113.48.221:8986/62
 
 #EXTINF:-1 tvg-id="telekafe" tvg-logo="https://epg.iptvx.one/picons/telekafe.png" group-title="Фильмовые и сериальные телеканалы", Телекафе HD
 https://tvset.xz666.duckdns.org/telekafe/index.m3u8
+
