@@ -1019,6 +1019,9 @@ http://5.188.159.128:8070/Bridge_TV_Deluxe/index.m3u8
 #EXTINF:-1 tvg-id="bridge-hd" tvg-logo="https://epg.iptvx.one/picons/bridge-hd.png" group-title="Музыкальные телеканалы", Bridge Deluxe HD
 http://217.113.25.19:6333/play/a010/index.m3u8
 
+#EXTINF:-1 tvg-id="bridge-tv-dance" tvg-logo="https://epg.iptvx.one/picons/bridge-tv-dance.png" group-title="Музыкальные телеканалы", Bridge Hits
+https://tvset.xz666.duckdns.org/dange_tv/video.m3u8
+
 #EXTINF:-1 tvg-id="bridge-tv-rock" tvg-logo="https://epg.iptvx.one/picons/bridge-tv-rock.png" group-title="Музыкальные телеканалы", Bridge Rock
 http://176.113.48.221:8986/147
 
@@ -1027,6 +1030,12 @@ http://tv.streams.baikal-telecom.net:8080/RT_DOC/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="bridge-tv" tvg-logo="https://epg.iptvx.one/picons/bridge-tv.png" group-title="Музыкальные телеканалы", Bridge TV
 http://217.113.25.19:6333/play/a046/index.m3u8
+
+#EXTINF:-1 tvg-id="bridge-tv-ruxit" tvg-logo="https://epg.iptvx.one/picons/bridge-tv-ruxit.png" group-title="Музыкальные телеканалы", Bridge Русский хит
+https://tvset.xz666.duckdns.org/rusong_tv/video.m3u8
+
+#EXTINF:-1 tvg-id="bridge-tv-shlager" tvg-logo="https://epg.iptvx.one/picons/bridge-tv-shlager.png" group-title="Музыкальные телеканалы", Bridge Шлягер
+https://tvset.xz666.duckdns.org/bridge_tv_shlyager/video.m3u8
 
 #EXTINF:-1 tvg-id="europa-plus-tv" tvg-logo="https://epg.iptvx.one/picons/europa-plus-tv.png" group-title="Музыкальные телеканалы", Europa Plus TV
 http://217.113.25.19:6333/play/a01q/index.m3u8
