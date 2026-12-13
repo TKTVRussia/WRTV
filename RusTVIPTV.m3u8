@@ -4703,6 +4703,9 @@ http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-id="rtg-int" tvg-logo="https://epg.iptvx.one/picons/rtg-int.png" group-title="Познавательные телеканалы", RTG International
 http://213.91.179.28:8000/play/a0bw
 
+#EXTINF:-1 tvg-id="rtg-hd" tvg-logo="https://epg.iptvx.one/picons/rtg-hd.png" group-title="Познавательные телеканалы", RTG HD
+https://tvset.xz666.duckdns.org/rtghd/video.m3u8
+
 #EXTINF:-1 tvg-id="rtg-tv" tvg-logo="https://epg.iptvx.one/picons/rtg-tv.png" group-title="Познавательные телеканалы", RTG TV
 http://176.113.48.221:8986/104
 
