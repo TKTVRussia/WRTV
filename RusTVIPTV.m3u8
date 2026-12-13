@@ -4655,6 +4655,9 @@ http://185.46.16.239:8000/Paramount_Comedy
 #EXTINF:-1 tvg-id="365-dnej" tvg-logo="https://epg.iptvx.one/picons/365-dnej.png" group-title="Познавательные телеканалы", 365 дней
 http://176.113.48.221:8986/135
 
+#EXTINF:-1 tvg-id="big-planet" tvg-logo="https://epg.iptvx.one/picons/big-planet.png" group-title="Познавательные телеканалы", Big Planet
+http://176.113.48.221:8986/87
+
 #EXTINF:-1 tvg-id="tv-brics" tvg-logo="https://epg.iptvx.one/picons/tv-brics.png" group-title="Познавательные телеканалы", BRICS HD
 http://rusbrics.mediacdn.ru/cdn/brics/russian/tracks-v1a1/mono.ts.m3u8
 
