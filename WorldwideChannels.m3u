@@ -434,11 +434,17 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 10 TV HD
 https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 24/7 Canal de Noticias HD
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+
 #EXTINF:-1 tvg-id="360-tunebox" tvg-logo="https://epg.iptvx.one/picons/360-tunebox.png" group-title="Иностранные телеканалы", 360TuneBox HD
 https://dash2.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 3Sat HD
 https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 7X Music HD
+https://stream.e2is.in/hls/7xMusic.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 88 Stereo HD
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
@@ -737,6 +743,9 @@ http://88.212.7.14/live/filmbox_hungary/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/filmbox-ru.png" group-title="Иностранные телеканалы", FilmBox+ One HD (Чехия)
 http://88.212.15.50/live/test_filmbox/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Folk Klub TV HD
+http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/food-network-eu.png" group-title="Иностранные телеканалы", Food Network HD (Чехия)
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 
@@ -805,6 +814,9 @@ https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Kika HD
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", KK TV HD
+https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Kolyokklub HD (Венгрия)
 http://88.212.7.14/live/kolyokklub_atk/index.m3u8
@@ -887,6 +899,9 @@ http://88.212.15.93:80/live/mb_hits/index.m3u8
 #EXTINF:-1 tvg-id="musicbox-sexy" tvg-logo="https://epg.iptvx.one/picons/musicbox-sexy.png" group-title="Иностранные телеканалы", Music Box Sexy HD
 http://88.212.15.93:80/live/mb_sexy/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Muzangala TV HD
+https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/national-geographic.png" group-title="Иностранные телеканалы", National Geographic HD (Чехия)
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 
@@ -926,6 +941,12 @@ http://mains.services/live/0228902066/tc674KJ3du/c365fe14-2b94-47df-b40b-3c2cd47
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Placid HD
 https://toy.vcdn.fyi/placid/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Plim Plim TV HD
+http://200.115.120.1:8000/play/ca091/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Pointe TV HD
+https://tv.pointville.ag/hls/mystream.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Pooya TV HD
 https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
 
@@ -953,6 +974,9 @@ https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="retro-music-cz" tvg-logo="https://epg.iptvx.one/picons/retro-music-cz.png" group-title="Иностранные телеканалы", Retro Music TV (Чехия)
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", RetroClub HD
+https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", RiC HD
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
 
@@ -973,6 +997,9 @@ https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", RTL Zwei HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", RTV HD
+http://iptv.rtv-ooe.at/stream.m3u8
 
 #EXTINF:-1 tvg-id="rt-news" tvg-logo="https://epg.iptvx.one/picons/rt-news.png" group-title="Иностранные телеканалы", Russia Today
 https://rt-glb.rttv.com/dvr/rtnews/playlist_1600Kb.m3u8
@@ -1019,6 +1046,12 @@ https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Sixx HD
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="https://epg.iptvx.one/picons/sky-news-uk.png" group-title="Иностранные телеканалы", Sky News Arabia HD
+https://stream.skynewsarabia.com/hls/sna_720.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sky-news-uk.png" group-title="Иностранные телеканалы", Sky News Arabia HD (Portrait)
+https://stream.skynewsarabia.com/vertical/vertical.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Spacetoon Arabic
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 
@@ -1052,6 +1085,15 @@ http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
 #EXTINF:-1 tvg-id="tbn-ru" tvg-logo="https://epg.iptvx.one/picons/tbn-ru.png" group-title="Иностранные телеканалы", TBN Russia HD
 https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Telefe
+http://200.115.120.1:8000/play/ca016/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Telefe
+http://190.108.83.69:8000/play/a08l/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Telefe HD
+https://cdnbarinas.tvzamora.com/telefe/index.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Telegold (Германия)
 https://telegold.iptv-playoutcenter.de/telegold/telegold-sat1/chunks.m3u8
 
@@ -1072,6 +1114,9 @@ http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Televízia Osem HD
 https://dash3.antik.sk/live/test_osem/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tlc.png" group-title="Иностранные телеканалы", TLC HD (Финляндия)
+https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tlc.png" group-title="Иностранные телеканалы", TLC HD (Чехия)
 http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
