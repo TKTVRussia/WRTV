@@ -4949,6 +4949,9 @@ http://217.113.25.19:6333/play/a045/index.m3u8
 #EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://epg.iptvx.one/picons/ntv-style.png" group-title="Познавательные телеканалы", НТВ Стиль жизни
 http://217.113.25.19:6333/play/a02k/index.m3u8
 
+#EXTINF:-1 tvg-id="oruzhie" tvg-logo="https://epg.iptvx.one/picons/oruzhie.png" group-title="Познавательные телеканалы", Оружие
+https://tvset.xz666.duckdns.org/oruzhie/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-logo="https://epg.iptvx.one/picons/oxota-i-rybalka.png" group-title="Познавательные телеканалы", Охота и рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 
