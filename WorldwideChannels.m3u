@@ -434,6 +434,9 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 10 TV HD
 https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", WXTV
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", 24/7 Canal de Noticias HD
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 
@@ -536,7 +539,7 @@ https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Arena Sport 1 HD
 http://88.212.15.50/live/test_arenasport/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Arte Germany HD
+#EXTINF:-1 tvg-id="arte-hd" tvg-logo="https://epg.iptvx.one/picons/arte-hd.png" group-title="Иностранные телеканалы", Arte Germany HD
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", AXN Adria
@@ -545,8 +548,26 @@ http://5.57.74.130:8000/play/a0at/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", AXN Movies HD
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Bahrain International HD
+https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Bahrain Quran HD
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Bahrain Sports 1 HD
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Bahrain Sports 2 HD
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Bahrain TV HD
+https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
+
 #EXTINF:-1 tvg-id="bbc" tvg-logo="https://epg.iptvx.one/picons/bbc.png" group-title="Иностранные телеканалы", BBC News HD
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Beautiful Life TV HD
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Benin TV Junior HD
 https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
@@ -634,6 +655,9 @@ http://88.212.7.11/live/test_ct1_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ct2-cz" tvg-logo="https://epg.iptvx.one/picons/ct2-cz.png" group-title="Иностранные телеканалы", CT2 HD (Чехия)
 http://88.212.7.11/live/test_ct2_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Dali TV HD
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 
 #EXTINF:-1 tvg-id="deluxe-music-de" tvg-logo="https://epg.iptvx.one/picons/deluxe-music-de.png" group-title="Иностранные телеканалы", Deluxe Music HD
 http://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
@@ -1076,8 +1100,14 @@ https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="star-family-eu" tvg-logo="https://epg.iptvx.one/picons/star-family-eu.png" group-title="Иностранные телеканалы", Star Family HD (Европа)
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Supreme Master TV HD
+https://lbs-us1.suprememastertv.com/720p.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Taevas TV7 HD
 https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", Taiwan Indigenous TV HD
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Иностранные телеканалы", TBN Baltia HD
 http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
@@ -1847,6 +1877,12 @@ https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/epik-drama.png" group-title="Польские телеканалы", Viasat Epic Drama Poland HD
 http://92.114.85.87:8001/play/a00x/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Севернокорейские телеканалы", Korean Central Television HD
+https://stream.intchoson.com/kctv/index.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Севернокорейские телеканалы", Korean Central Television HD
+https://stream.intchoson.com/kctv/main_stream.m3u8
+
 #EXTINF:-1 tvg-id="a-haber-tr" tvg-logo="https://epg.iptvx.one/picons/a-haber-tr.png" group-title="Турецкие телеканалы", A Haber HD
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p.m3u8
 
@@ -1889,6 +1925,15 @@ https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
 #EXTINF:-1 tvg-id="36-6-tv" tvg-logo="https://epg.iptvx.one/picons/36-6-tv.png" group-title="Украинские телеканалы", 36.6 TV HD
 https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Украинские телеканалы", Avtoradio Ukraine HD
+http://138.201.201.47//playlist.php?id=avtoradio_fm
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Украинские телеканалы", Channel 7 Ukraine HD
+http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
+
+#EXTINF:-1 tvg-id="filmua-drama" tvg-logo="https://epg.iptvx.one/picons/filmua-drama.png" group-title="Украинские телеканалы", FilmUADrama HD
+https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ua-tv" tvg-logo="https://epg.iptvx.one/picons/ua-tv.png" group-title="Украинские телеканалы", FreeДом
 https:/dash2.antik.sk/live/test_uatv/playlist.m3u8
 
@@ -1897,6 +1942,9 @@ https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Украинские телеканалы", Izmail TV
 https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8
+
+#EXTINF:-1 tvg-id="inter-plus-ua" tvg-logo="https://epg.iptvx.one/picons/inter-plus-ua.png" group-title="Украинские телеканалы", Iнтер+ HD
+https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
 
 #EXTINF:-1 tvg-id="kvartal-tv" tvg-logo="https://epg.iptvx.one/picons/kvartal-tv.png" group-title="Украинские телеканалы", RAZ 3 International HD
 https:/dash2.antik.sk/live/kvartal_tv/playlist.m3u8
@@ -1907,6 +1955,9 @@ https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/Ukraine24.stream/playlist.m3u
 #EXTINF:-1 tvg-id="epik-drama" tvg-logo="https://epg.iptvx.one/picons/epik-drama.png" group-title="Украинские телеканалы", Viasat Epic Drama Ukraine
 http://195.189.60.253/118/index.m3u8
 
+#EXTINF:-1 tvg-id="armia-tv-ua" tvg-logo="https://epg.iptvx.one/picons/armia-tv-ua.png" group-title="Украинские телеканалы", Армiя ТБ HD
+http://195.54.52.40/test/index.m3u8
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Украинские телеканалы", Гlas Plus
 http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 
@@ -1915,6 +1966,9 @@ https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 
 #EXTINF:-1 tvg-id="dacha" tvg-logo="https://epg.iptvx.one/picons/dacha.png" group-title="Украинские телеканалы", Дача HD
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="espreso-tv" tvg-logo="https://epg.iptvx.one/picons/espreso-tv.png" group-title="Украинские телеканалы", Еспресо TV HD
+https://dash4.antik.sk/live/test_espresso/playlist.m3u8
 
 #EXTINF:-1 tvg-id="kus-kus" tvg-logo="https://epg.iptvx.one/picons/kus-kus.png" group-title="Украинские телеканалы", Кус-кус HD
 https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
@@ -1955,7 +2009,7 @@ https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", Animaux HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", Arte France HD
+#EXTINF:-1 tvg-id="arte-hd" tvg-logo="https://epg.iptvx.one/picons/arte-hd.png" group-title="Французские телеканалы", Arte France HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Французские телеканалы", Action
@@ -2173,6 +2227,138 @@ https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 
 #EXTINF:-1 tvg-id="arirang" tvg-logo="https://epg.iptvx.one/picons/arirang.png" group-title="Южнокорейские телеканалы", Arirang HD
 https://dash3.antik.sk/live/test_arirang/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", BBS HD
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", BTN TV HD
+https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", CJ OnStyle
+https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", CJ OnStyle Plus
+https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", EBS 1
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", EBS 1
+https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", EBS 2
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", EBS E
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", EBS kids
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", EBS+ 1
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", EBS+ 2
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", FGTV HD
+https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", GCN24 Korean HD
+http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", Gongyoung Shopping HD
+https://etv.publichs.com/live5.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", GS My Shop HD
+https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", GS Shop HD
+https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", GugakTV HD
+https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", HLAO-DTV HD
+https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", HLCG-DTV HD
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", HLKJ-DTV HD
+https://media.jibs.co.kr/stream/1/play.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", Home & Shopping HD
+https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", Hyundai Home Shopping HD
+https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", Hyundai Home Shopping Plus HD
+https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", KCTV HD
+http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", KFM HD
+http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", Korea TV HD
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", MBC Chuncheon HD
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", MBC Chungbuk HD
+http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", MBC Daegu
+https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", MBC Daejeon HD
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", MBC Mokpo HD
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", NBS Korea HD
+https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", OUN TV HD
+https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", SBS CJB HD
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", SBS G1 HD
+http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", SBS JIBS HD
+http://123.140.197.22/stream/1/play.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", SBS JTV
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", Shinsegae Shopping TV HD
+https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", Shopping NT HD
+https://live.shoppingntmall.com/live/10011.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", TBS Seoul HD
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", TV Chosun 2 HD
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", TV Chosun HD
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", W Shopping HD
+https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Южнокорейские телеканалы", WBC TV HD
+https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/cartoon-network.png" group-title="Японские телеканалы", Cartoon Network Japan HD
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
