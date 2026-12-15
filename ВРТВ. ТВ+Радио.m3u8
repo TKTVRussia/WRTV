@@ -6128,6 +6128,9 @@ http://stitch.teletarget.ru/vintera/mediasport/index.m3u8
 #EXTINF:-1 tvg-id="moto-drive" tvg-logo="https://epg.iptvx.one/picons/moto-drive.png" group-title="Спортивные телеканалы", Мото Драйв ТВ HD
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 
+#EXTINF:-1 tvg-id="russky-ekstrim" tvg-logo="https://epg.iptvx.one/picons/russky-ekstrim.png" group-title="Спортивные телеканалы", Русский экстрим HD
+https://tvset.xz666.duckdns.org/ru_extrem/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-id="start" tvg-logo="https://epg.iptvx.one/picons/start.png" group-title="Спортивные телеканалы", Старт
 https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/480p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8?live=15&ref=https://tvstart.ru/channels/tv-start/
 
