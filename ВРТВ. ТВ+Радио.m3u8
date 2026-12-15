@@ -4829,6 +4829,9 @@ http://88.218.242.237:8001/eda
 #EXTINF:-1 tvg-id="zhivaya-planeta" tvg-logo="https://epg.iptvx.one/picons/zhivaya-planeta.png" group-title="Познавательные телеканалы", Живая Планета
 http://185.46.16.239:8000/Zhivaya_Planeta
 
+#EXTINF:-1 tvg-id="zhivaya-planeta" tvg-logo="https://epg.iptvx.one/picons/zhivaya-planeta.png" group-title="Познавательные телеканалы", Живая Планета
+https://tvset.xz666.duckdns.org/zhivaya_planeta/index.m3u8
+
 #EXTINF:-1 tvg-id="zhivi" tvg-logo="https://epg.iptvx.one/picons/zhivi.png" group-title="Познавательные телеканалы", Живи
 http://213.91.179.28:8000/play/a0bg
 
