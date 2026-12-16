@@ -134,9 +134,6 @@ https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="Mkpnet", НТВ
 https://flussonic.mkpnet.ru/tv-1bc5d712ea5ace74/video.m3u8
 
-#EXTINF:-1 tvg-id="otr" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="Mkpnet", ОТР
-https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
-
 #EXTINF:-1 tvg-id="pervy" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="Mkpnet", Первый канал
 https://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
 
@@ -151,12 +148,6 @@ https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8
 
 #EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="Mkpnet", Рен ТВ
 https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8
-
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Mkpnet", Россия-1
-https://flussonic.mkpnet.ru/tv-d696bdfd6a0e4373/video.m3u8
-
-#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Mkpnet", Россия-24
-https://flussonic.mkpnet.ru/tv-6c5b49dbcf811fc6/video.m3u8
 
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Mkpnet", Россия-Культура
 https://flussonic.mkpnet.ru/tv-111deaa2142146ee/video.m3u8
@@ -488,6 +479,9 @@ https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=eg
 #EXTINF:-1 tvg-id="centralnoye-tv" tvg-logo="https://epg.iptvx.one/picons/centralnoye-tv.png" group-title="Rutube", Центральное телевидение
 https://bl.rutube.ru/livestream/d751dcb6c61658ec76461bc166d6e529/index.m3u8?s=gNWa124xompFn0MhAI98wA&e=2088592747&scheme=https
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://smartuniversity.susu.ru/media/k2/items/cache/d6c28c6582af8287b0eef478e4a8f548_XL.jpg" group-title="Rutube", ЮУрГУ ТВ HD (Челябинск)
+https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=UeJK4mTGmG0UD9kVJfO5VQ&e=2093944688&scheme=https
+
 #EXTINF:-1 tvg-id="baby-time" tvg-logo="https://epg.iptvx.one/picons/baby-time.png" group-title="Uplink", Baby Time
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv2
 
@@ -505,6 +499,9 @@ https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv2
 
 #EXTINF:-1 tvg-id="kvn-tv" tvg-logo="https://epg.iptvx.one/picons/kvn-tv.png" group-title="Uplink", КВН ТВ
 https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv2
+
+#EXTINF:-1 tvg-id="kinoseria-int" tvg-logo="https://epg.iptvx.one/picons/kinoseria-int.png" group-title="Uplink", Киносерия International
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv2
 
 #EXTINF:-1 tvg-id="pervy" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="Vitrina TV", Первый канал HD
 http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjMvMXR2LzF0dmNoL3N0cmVhbXMuanNvbg
@@ -610,12 +607,6 @@ http://178.124.207.1:1780/tvphd
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/pinsk-tv.png" group-title="Белорусские телеканалы", Пинск HD
 http://87.252.229.200:8083/pinsk
-
-#EXTINF:-1 tvg-id="sojuzny" tvg-logo="https://epg.iptvx.one/picons/sojuzny.png" group-title="Белорусские телеканалы", Союзный
-https://souzny.mediacdn.ru/cdn/souzny/tracks-v3a1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-id="sojuzny" tvg-logo="https://epg.iptvx.one/picons/sojuzny.png" group-title="Белорусские телеканалы", Союзный HD
-http://souzny.mediacdn.ru/cdn/souzny/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="sport-tv-by" tvg-logo="https://epg.iptvx.one/picons/sport-tv-by.png" group-title="Белорусские телеканалы", Спорт ТВ HD
 http://media1.skifnet.by/sporttv/index.m3u8
@@ -3072,9 +3063,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8?version=2&offset=-2880
 http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8?version=2&offset=-32400
 
 #EXTINF:-1 tvg-id="ani" tvg-logo="https://epg.iptvx.one/picons/ani.png" group-title="Детские телеканалы", Ani
-http://185.46.16.239:8000/Ani
-
-#EXTINF:-1 tvg-id="ani" tvg-logo="https://epg.iptvx.one/picons/ani.png" group-title="Детские телеканалы", Ani
 http://217.113.25.19:6333/play/a03g/index.m3u8
 
 #EXTINF:-1 tvg-id="ani" tvg-logo="https://epg.iptvx.one/picons/ani.png" group-title="Детские телеканалы", Ani
@@ -3119,14 +3107,8 @@ http://85.117.61.84/tiji/index.m3u8
 #EXTINF:-1 tvg-id="tiji" tvg-logo="https://epg.iptvx.one/picons/tiji.png" group-title="Детские телеканалы", TiJi
 https://tvset.xz666.duckdns.org/tiji/index.m3u8
 
-#EXTINF:-1 tvg-id="v-gostiax-u-skazki" tvg-logo="https://epg.iptvx.one/picons/v-gostiax-u-skazki.png" group-title="Детские телеканалы", В гостях у сказки HD
-http://185.46.16.239:8000/V_gostyakh_u_skazki
-
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://img-s.kanal-o.ru/2024-04-08/fmt_89_24_nupogodi.jpg" group-title="Детские телеканалы", Волк и Заяц
 https://sirius.movify.tv/VilksUnZakis_Mpeg4/video.m3u8
-
-#EXTINF:-1 tvg-id="detsky" tvg-logo="https://epg.iptvx.one/picons/detsky.png" group-title="Детские телеканалы", Детский
-http://185.46.16.239:8000/Detskiy
 
 #EXTINF:-1 tvg-id="detsky" tvg-logo="https://epg.iptvx.one/picons/detsky.png" group-title="Детские телеканалы", Детский HD
 https://tvset.xz666.duckdns.org/detskiy_hd/tracks-v1a1a2l1/mono.ts.m3u8
@@ -3141,9 +3123,6 @@ http://85.117.37.43/karusel/index.m3u8
 http://31.131.141.195:8000/play/1080/index.m3u8
 
 #EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Детские телеканалы", Карусель
-http://185.46.16.239:8000/Karusel
-
-#EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Детские телеканалы", Карусель
 http://185.37.150.46/Karusel/index.m3u8
 
 #EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Детские телеканалы", Карусель
@@ -3155,6 +3134,9 @@ https://tvset.xz666.duckdns.org/karusel/index.m3u8
 #EXTINF:-1 tvg-id="karusel-pl4" tvg-logo="https://epg.iptvx.one/picons/karusel-pl4.png" group-title="Детские телеканалы", Карусель (+4)
 http://vod.tuva.ru/karusel/index.m3u8
 
+#EXTINF:-1 tvg-id="karusel-pl2" tvg-logo="https://epg.iptvx.one/picons/karusel-pl2.png" group-title="Детские телеканалы", Карусель HD (+2)
+https://tvset.xz666.duckdns.org/karusel_hd/tracks-v1a1a2l1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-id="kinomult" tvg-logo="https://epg.iptvx.one/picons/kinomult.png" group-title="Детские телеканалы", КиноМульт
 https://tvset.xz666.duckdns.org/kinomult/index.m3u8
 
@@ -3165,16 +3147,10 @@ http://217.113.25.19:6333/play/a01d/index.m3u8
 https://venera.movify.tv/MamontRu/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="mult" tvg-logo="https://epg.iptvx.one/picons/mult.png" group-title="Детские телеканалы", Мульт
-http://185.46.16.239:8000/Mult
-
-#EXTINF:-1 tvg-id="mult" tvg-logo="https://epg.iptvx.one/picons/mult.png" group-title="Детские телеканалы", Мульт
 http://217.113.25.19:6333/play/a00o/index.m3u8
 
 #EXTINF:-1 tvg-id="mult" tvg-logo="https://epg.iptvx.one/picons/mult.png" group-title="Детские телеканалы", Мульт
 https://tvset.xz666.duckdns.org/mult/index.m3u8
-
-#EXTINF:-1 tvg-id="mult" tvg-logo="https://epg.iptvx.one/picons/mult.png" group-title="Детские телеканалы", Мульт HD
-http://185.46.16.239:8000/Mir_24
 
 #EXTINF:-1 tvg-id="mult" tvg-logo="https://epg.iptvx.one/picons/mult.png" group-title="Детские телеканалы", Мульт International
 http://85.117.61.84/mult/index.m3u8
@@ -3219,9 +3195,6 @@ http://91.205.196.7:8000/play/a03a
 http://213.91.179.28:8000/play/a07g
 
 #EXTINF:-1 tvg-id="malysh" tvg-logo="https://epg.iptvx.one/picons/malysh.png" group-title="Детские телеканалы", Супергерои
-http://185.46.16.239:8000/National_Geographic_HD
-
-#EXTINF:-1 tvg-id="malysh" tvg-logo="https://epg.iptvx.one/picons/malysh.png" group-title="Детские телеканалы", Супергерои
 http://109.94.1.3:8080/132/index.m3u8
 
 #EXTINF:-1 tvg-id="malysh" tvg-logo="https://epg.iptvx.one/picons/malysh.png" group-title="Детские телеканалы", Супергерои HD
@@ -3259,6 +3232,9 @@ https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/108
 
 #EXTINF:-1 tvg-id="360-news" tvg-logo="https://epg.iptvx.one/picons/360-news.png" group-title="Информационные телеканалы", 360.RU Новости HD
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://iptvx.one/assets/files/2025-07-05/1751756884-794656-news-front1.png" group-title="Информационные телеканалы", NewsFront HD
+https://tv.2kita.com/stream/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://epg.iptvx.one/picons/rt-news.png" group-title="Информационные телеканалы", RT Arabic HD
 http://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
@@ -3380,17 +3356,11 @@ http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="rzhd-tv" tvg-logo="https://epg.iptvx.one/picons/rzhd-tv.png" group-title="Информационные телеканалы", РЖД ТВ HD
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="rzhd-tv" tvg-logo="https://epg.iptvx.one/picons/rzhd-tv.png" group-title="Информационные телеканалы", РЖД ТВ HD
-http://185.46.16.239:8000/Nat_Geo_Wild_HD
-
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Информационные телеканалы", Россия 24
 http://vod.tuva.ru/rossia24/index.m3u8
 
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Информационные телеканалы", Россия-24
 http://31.131.141.195:8000/play/1070/index.m3u8
-
-#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Информационные телеканалы", Россия-24
-http://185.46.16.239:8000/Rossiya_24
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Информационные телеканалы", СатКом Инфо
 http://176.123.192.37/playlist.m3u8
@@ -3479,6 +3449,9 @@ http://194.26.229.213/chdtv_ru_rock/index.m3u8
 #EXTINF:-1 tvg-id="no_epg_music" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", ITC Kino HD
+http://185.57.68.33:8091/237/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="http://jtx-online.ru/JTX.png" group-title="Кинозалы", JTX Online HD
 https://jtx-online.ru/live/jtx/play-public.m3u8
 
@@ -3494,6 +3467,9 @@ https://edge1-eu-west.picarto.tv/stream/hls/golive+TMFRUS/1_0/index.m3u8
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://i.pinimg.com/474x/f7/42/b2/f742b2c6fd62b691d11a7db144041ad2.jpg" group-title="Кинозалы", Tom and Jerry HD
 https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
 
+#EXTINF:-1 tvg-id="detkinoint-tviksel" tvg-logo="https://epg.iptvx.one/picons/detkinoint-tviksel.png" group-title="Кинозалы", Детское кино International
+http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", Зов ТВ HD
 https://183.giatvcdn.com/giatv/giatv-tvzovlivestream/tvzovlivestream/playlist.m3u8
 
@@ -3503,8 +3479,38 @@ https://183.giatvcdn.com/giatv/giatv-tvzov%20RED/tvzov%20RED/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="http://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы", Зов ТВ Чёрный HD
 https://183.giatvcdn.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="kino1int-tviksel" tvg-logo="https://epg.iptvx.one/picons/kino1int-tviksel.png" group-title="Кинозалы", Кино 1 International
+http://195.209.212.23:8081/hls/Kino_1_int/playlist.m3u8
+
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://i.pinimg.com/originals/01/dc/e2/01dce2acb29c7ce2edebd5337187a99b.jpg" group-title="Кинозалы", Чип и Дейл HD
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
+
+#EXTINF:-1 tvg-id="cineman-svaty" tvg-logo="https://epg.iptvx.one/picons/cineman-svaty.png" group-title="Кинозалы (тест)", Cineman Сваты HD
+http://cdn.iptvcinema.ru/lb0/cineman_svaty/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
+#EXTINF:-1 tvg-id="kernel-timonpumba" tvg-logo="https://epg.iptvx.one/picons/kernel-timonpumba.png" group-title="Кинозалы (тест)", Kernel TV Тимон и Пумба HD
+http://cdn.iptvcinema.ru/lb0/kernel_timonpumba/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
+#EXTINF:-1 tvg-id="liberty-mim" tvg-logo="https://epg.iptvx.one/picons/liberty-mim.png" group-title="Кинозалы (тест)", Liberty Маша и Медведь HD
+http://cdn.iptvcinema.ru/liberty_mim_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
+#EXTINF:-1 tvg-id="liberty-svaty" tvg-logo="https://epg.iptvx.one/picons/liberty-svaty.png" group-title="Кинозалы (тест)", Liberty Сваты HD
+http://cdn.iptvcinema.ru/liberty_svaty_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
+#EXTINF:-1 tvg-id="minimax-voronini" tvg-logo="https://epg.iptvx.one/picons/minimax-voronini.png" group-title="Кинозалы (тест)", MM Воронины HD
+http://cdn.iptvcinema.ru/minimax_voronini/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
+#EXTINF:-1 tvg-id="minimax-police" tvg-logo="https://epg.iptvx.one/picons/minimax-police.png" group-title="Кинозалы (тест)", MM Полицейский с рублёвки HD
+http://cdn.iptvcinema.ru/minimax_police_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
+#EXTINF:-1 tvg-id="minimax-svati" tvg-logo="https://epg.iptvx.one/picons/minimax-svati.png" group-title="Кинозалы (тест)", MM Сваты HD
+http://cdn.iptvcinema.ru/minimax_svati/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://uma-static.rtbcdn.ru/cwebp/pic/cardimage/0f/48/0f4801a619b229408c28c0aeffb5262e.jpg" group-title="Кинозалы (тест)", Venera TV Маша и Медведь HD
+http://cdn.iptvcinema.ru/lb0/veneratv_masha_i_medved/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://xamovich.github.io/img/smeshariki.png" group-title="Кинозалы (тест)", Venera TV Смешарики HD
+http://cdn.iptvcinema.ru/lb0/veneratv_smeshariki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
 
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="Кинозалы Antenna", Antenna Азиатские боевики HD
 https://cdn.rostelekom-cdn.sbs/live/58lpE2GiC6ZWM3yy.m3u8
@@ -4182,9 +4188,6 @@ http://217.113.25.19:6333/play/a01q/index.m3u8
 http://tntm.mediacdn.ru/cdn/tntmusic/tracks-v3a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="tnt-music" tvg-logo="https://epg.iptvx.one/picons/tnt-music.png" group-title="Музыкальные телеканалы", FON Music
-http://185.46.16.239:8000/Nashe_TV
-
-#EXTINF:-1 tvg-id="tnt-music" tvg-logo="https://epg.iptvx.one/picons/tnt-music.png" group-title="Музыкальные телеканалы", FON Music
 http://185.121.1.163:8083/THTMusic/index.m3u8
 
 #EXTINF:-1 tvg-id="tnt-music" tvg-logo="https://epg.iptvx.one/picons/tnt-music.png" group-title="Музыкальные телеканалы", FON Music HD
@@ -4212,9 +4215,6 @@ http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 http://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 
 #EXTINF:-1 tvg-id="muztv" tvg-logo="https://epg.iptvx.one/picons/muztv.png" group-title="Музыкальные телеканалы", Муз ТВ
-http://185.46.16.239:8000/Muz_TV
-
-#EXTINF:-1 tvg-id="muztv" tvg-logo="https://epg.iptvx.one/picons/muztv.png" group-title="Музыкальные телеканалы", Муз ТВ
 http://5.188.221.43:8080/play/muz_tv
 
 #EXTINF:-1 tvg-id="muztv-pl4" tvg-logo="https://epg.iptvx.one/picons/muztv-pl4.png" group-title="Музыкальные телеканалы", Муз ТВ (+4)
@@ -4229,7 +4229,7 @@ http://31.131.141.195:8000/play/2100/index.m3u8
 #EXTINF:-1 tvg-id="la-minor" tvg-logo="https://epg.iptvx.one/picons/la-minor.png" group-title="Музыкальные телеканалы", Музыка Live
 http://176.113.48.221:8986/84
 
-#EXTINF:-1 tvg-id="muzyka-pervogo" tvg-logo="https://epg.iptvx.one/picons/muzyka-pervogo.png" group-title="Музыкальные телеканалы", Музыка Первого
+#EXTINF:-1 tvg-id="muzyka-pervogo" tvg-logo="https://epg.iptvx.one/picons/muzyka-pervogo.png" group-title="Музыкальные телеканалы", Музыка Первого International
 http://91.205.196.7:8000/play/a01y
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://sun9-86.userapi.com/7z2c1TGqToSY32TyelsMpyhD8iRNwaSz-2lu-g/7et_Eh4nVjc.jpg" group-title="Музыкальные телеканалы", Новое Радио ТВ
@@ -4258,9 +4258,6 @@ http://85.117.61.84/shanson/index.m3u8
 
 #EXTINF:-1 tvg-id="shanson-tv" tvg-logo="https://epg.iptvx.one/picons/shanson-tv.png" group-title="Музыкальные телеканалы", Шансон ТВ
 http://176.113.48.221:8986/118
-
-#EXTINF:-1 tvg-id="shanson-tv" tvg-logo="https://epg.iptvx.one/picons/shanson-tv.png" group-title="Музыкальные телеканалы", Шансон ТВ International
-http://185.46.16.239:8000/Shanson
 
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="НТВ", НТВ
 https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v3a1/rewind-7150.ts.m3u8
@@ -4506,13 +4503,13 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/play
 http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist_sdhigh.m3u8
 
 #EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Общероссийские эфирные телеканалы", Звезда
-http://185.46.16.239:8000/Zvezda
-
-#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Общероссийские эфирные телеканалы", Звезда
 http://5.188.221.43:8080/play/zvezda
 
 #EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Общероссийские эфирные телеканалы", Звезда
 http://31.131.141.195:8000/play/2070/index.m3u8
+
+#EXTINF:-1 tvg-id="zvezda-pl2" tvg-logo="https://epg.iptvx.one/picons/zvezda-pl2.png" group-title="Общероссийские эфирные телеканалы", Звезда (+2)
+https://tvset.xz666.duckdns.org/zvezda/tracks-v1a1a2l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="zvezda-pl4" tvg-logo="https://epg.iptvx.one/picons/zvezda-pl4.png" group-title="Общероссийские эфирные телеканалы", Звезда (+4)
 http://vod.tuva.ru/zvezda/index.m3u8
@@ -4522,9 +4519,6 @@ http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 
 #EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Общероссийские эфирные телеканалы", Звезда HD
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
-
-#EXTINF:-1 tvg-id="mir" tvg-logo="https://epg.iptvx.one/picons/mir.png" group-title="Общероссийские эфирные телеканалы", Мир
-http://185.46.16.239:8000/Mir
 
 #EXTINF:-1 tvg-id="mir" tvg-logo="https://epg.iptvx.one/picons/mir.png" group-title="Общероссийские эфирные телеканалы", Мир
 http://5.188.221.43:8080/play/mir
@@ -4555,9 +4549,6 @@ http://91.205.196.7:8000/play/a012
 
 #EXTINF:-1 tvg-id="mir" tvg-logo="https://epg.iptvx.one/picons/mir.png" group-title="Общероссийские эфирные телеканалы", Мир HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="Общероссийские эфирные телеканалы", НТВ
-http://185.46.16.239:8000/NTV
 
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="Общероссийские эфирные телеканалы", НТВ
 http://5.188.221.43:8080/play/ntv
@@ -4631,9 +4622,6 @@ http://5.188.221.43:8080/play/ren-tv
 #EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="Общероссийские эфирные телеканалы", Рен ТВ
 http://31.131.141.195:8000/play/2010/index.m3u8
 
-#EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="Общероссийские эфирные телеканалы", Рен ТВ
-http://185.46.16.239:8000/REN_TV
-
 #EXTINF:-1 tvg-id="rentv-pl2" tvg-logo="https://epg.iptvx.one/picons/rentv-pl2.png" group-title="Общероссийские эфирные телеканалы", Рен ТВ (+2)
 https://tvset.xz666.duckdns.org/rentv/index.m3u8
 
@@ -4664,12 +4652,6 @@ http://vod.tuva.ru/kultura/index.m3u8
 #EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Общероссийские эфирные телеканалы", Россия-1
 http://31.131.141.195:8000/play/1020/index.m3u8
 
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Общероссийские эфирные телеканалы", Россия-1
-http://185.46.16.239:8000/Rossiya_1
-
-#EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Общероссийские эфирные телеканалы", Россия-Культура
-http://185.46.16.239:8000/Rossiya_K
-
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Общероссийские эфирные телеканалы", Россия-Культура
 http://5.188.221.43:8080/play/rossia_k
 
@@ -4685,6 +4667,12 @@ https://streaming.thestream.cyou/live/211-req_offset_28000000-req_window_0-1k_v5
 #EXTINF:-1 tvg-id="rtr-planeta-arm" tvg-logo="https://epg.iptvx.one/picons/rtr-planeta-azia.png" group-title="Общероссийские эфирные телеканалы", РТР-Планета (Армения)
 http://91.205.196.7:8000/play/a00c
 
+#EXTINF:-1 tvg-id="sojuzny" tvg-logo="https://epg.iptvx.one/picons/sojuzny.png" group-title="Общероссийские эфирные телеканалы", Союзный
+https://souzny.mediacdn.ru/cdn/souzny/tracks-v3a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="sojuzny" tvg-logo="https://epg.iptvx.one/picons/sojuzny.png" group-title="Общероссийские эфирные телеканалы", Союзный HD
+http://souzny.mediacdn.ru/cdn/souzny/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Общероссийские эфирные телеканалы", ТВ Центр
 http://5.188.221.43:8080/play/tv-centr
 
@@ -4693,9 +4681,6 @@ https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Общероссийские эфирные телеканалы", ТВЦ
 http://31.131.141.195:8000/play/1100/index.m3u8
-
-#EXTINF:-1 tvg-id="365-dnej" tvg-logo="https://epg.iptvx.one/picons/365-dnej.png" group-title="Познавательные телеканалы", 365 дней
-http://185.46.16.239:8000/Paramount_Comedy
 
 #EXTINF:-1 tvg-id="365-dnej" tvg-logo="https://epg.iptvx.one/picons/365-dnej.png" group-title="Познавательные телеканалы", 365 дней
 http://176.113.48.221:8986/135
@@ -4838,23 +4823,11 @@ http://217.113.25.19:6333/play/a03w/index.m3u8
 #EXTINF:-1 tvg-id="xo4u-vsio-znat" tvg-logo="https://epg.iptvx.one/picons/xo4u-vsio-znat.png" group-title="Познавательные телеканалы", Док HD
 http://stitch.teletarget.ru/vintera/hochuvseznat/index.m3u8
 
-#EXTINF:-1 tvg-id="xo4u-vsio-znat" tvg-logo="https://epg.iptvx.one/picons/xo4u-vsio-znat.png" group-title="Познавательные телеканалы", Док HD
-http://5.188.221.43:8080/play/hochy_vse_znat_hd
-
-#EXTINF:-1 tvg-id="doktor" tvg-logo="https://epg.iptvx.one/picons/doktor.png" group-title="Познавательные телеканалы", Доктор
-http://185.46.16.239:8000/Doktor
-
 #EXTINF:-1 tvg-id="doktor" tvg-logo="https://epg.iptvx.one/picons/doktor.png" group-title="Познавательные телеканалы", Доктор
 http://178.134.1.158:8081/doktor/index.m3u8
 
-#EXTINF:-1 tvg-id="drive" tvg-logo="https://epg.iptvx.one/picons/drive.png" group-title="Познавательные телеканалы", Драйв
-http://185.46.16.239:8000/Drayv
-
 #EXTINF:-1 tvg-id="eda" tvg-logo="https://epg.iptvx.one/picons/eda.png" group-title="Познавательные телеканалы", Еда
 http://88.218.242.237:8001/eda
-
-#EXTINF:-1 tvg-id="zhivaya-planeta" tvg-logo="https://epg.iptvx.one/picons/zhivaya-planeta.png" group-title="Познавательные телеканалы", Живая Планета
-http://185.46.16.239:8000/Zhivaya_Planeta
 
 #EXTINF:-1 tvg-id="zhivaya-planeta" tvg-logo="https://epg.iptvx.one/picons/zhivaya-planeta.png" group-title="Познавательные телеканалы", Живая Планета
 https://tvset.xz666.duckdns.org/zhivaya_planeta/index.m3u8
@@ -4887,9 +4860,6 @@ http://176.113.48.221:8986/145
 https://tvset.xz666.duckdns.org/zoo_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="istoria" tvg-logo="https://epg.iptvx.one/picons/istoria.png" group-title="Познавательные телеканалы", История
-http://185.46.16.239:8000/Istoriya
-
-#EXTINF:-1 tvg-id="istoria" tvg-logo="https://epg.iptvx.one/picons/istoria.png" group-title="Познавательные телеканалы", История
 http://217.113.25.19:6333/play/a01j/index.m3u8
 
 #EXTINF:-1 tvg-id="kongresstv" tvg-logo="https://epg.iptvx.one/picons/kongresstv.png" group-title="Познавательные телеканалы", Конгресс ТВ
@@ -4911,16 +4881,10 @@ http://85.117.61.84/planeta/index.m3u8
 http://217.113.25.19:6333/play/a01g/index.m3u8
 
 #EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://epg.iptvx.one/picons/moya-planeta.png" group-title="Познавательные телеканалы", Моя Планета HD
-http://185.46.16.239:8000/Planeta_HD
-
-#EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://epg.iptvx.one/picons/moya-planeta.png" group-title="Познавательные телеканалы", Моя Планета HD
 https://tvset.xz666.duckdns.org/my_planet/index.m3u8
 
 #EXTINF:-1 tvg-id="muzhskoy" tvg-logo="https://epg.iptvx.one/picons/muzhskoy.png" group-title="Познавательные телеканалы", Мужской
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
-
-#EXTINF:-1 tvg-id="nauka-20" tvg-logo="https://epg.iptvx.one/picons/nauka-20.png" group-title="Познавательные телеканалы", Наука
-http://185.46.16.239:8000/Nauka_2.0
 
 #EXTINF:-1 tvg-id="nauka-20" tvg-logo="https://epg.iptvx.one/picons/nauka-20.png" group-title="Познавательные телеканалы", Наука
 http://217.113.25.19:6333/play/a01f/index.m3u8
@@ -4932,7 +4896,7 @@ https://vod.tuva.ru/nauka2/index.m3u8
 https://fonbet.mediacdn.ru/live/nashatema/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="nasha-tema" tvg-logo="https://epg.iptvx.one/picons/nasha-tema.png" group-title="Познавательные телеканалы", Наша тема HD
-http://live-3.otcnet.ru/nashatema/index.m3u8
+http://live-3.otcnet.ru/nashatema/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="neizvestnaya-planeta" tvg-logo="https://epg.iptvx.one/picons/neizvestnaya-planeta.png" group-title="Познавательные телеканалы", Неизвестная Планета HD
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
@@ -4964,7 +4928,7 @@ http://217.113.25.19:6333/play/a01c/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="http://static.tildacdn.net/tild6563-6331-4239-b637-636534616138/1_.jpg" group-title="Познавательные телеканалы", Первый медицинский HD
 http://rq3qltxnbx1.a.trbcdn.net/livemaster/8hwxnq4s0v_efir0_tcode1080p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Познавательные телеканалы", Первый Туристический HD
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Познавательные телеканалы", Первый туристический HD
 http://91.186.196.185/hls/hotels/stream.m3u8
 
 #EXTINF:-1 tvg-id="perpetmobile" tvg-logo="https://epg.iptvx.one/picons/perpetmobile.png" group-title="Познавательные телеканалы", Перпетуум Мобиле HD
@@ -4981,9 +4945,6 @@ http://cdn-01.bonus-tv.ru/prosveschenie_edge/tracks-v1a1/index.m3u8
 
 #EXTINF:-1 tvg-id="pes-i-ko" tvg-logo="https://epg.iptvx.one/picons/pes-i-ko.png" group-title="Познавательные телеканалы", Пёс и Ко
 http://88.218.242.237:8001/pes-i-ko
-
-#EXTINF:-1 tvg-id="pes-i-ko" tvg-logo="https://epg.iptvx.one/picons/pes-i-ko.png" group-title="Познавательные телеканалы", Пёс и Ко
-http://185.46.16.239:8000/Pes_i_Ko
 
 #EXTINF:-1 tvg-id="chestny-detektiv" tvg-logo="https://epg.iptvx.one/picons/chestny-detektiv.png" group-title="Познавательные телеканалы", Смотрим. Честный детектив
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8
@@ -5036,6 +4997,9 @@ http://185.46.16.239:8000/Domashniy
 #EXTINF:-1 tvg-id="domashny" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="Развлекательные телеканалы", Домашний
 http://31.131.141.195:8000/play/a001/index.m3u8
 
+#EXTINF:-1 tvg-id="domashny-pl2" tvg-logo="https://epg.iptvx.one/picons/domashny-pl2.png" group-title="Развлекательные телеканалы", Домашний (+2)
+https://tvset.xz666.duckdns.org/domashny/tracks-v1a1a2l1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-id="domashny-int" tvg-logo="https://epg.iptvx.one/picons/domashny-int.png" group-title="Развлекательные телеканалы", Домашний International
 http://91.205.196.7:8000/play/a037
 
@@ -5059,6 +5023,9 @@ https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 
 #EXTINF:-1 tvg-id="klukva" tvg-logo="https://epg.iptvx.one/picons/klukva.png" group-title="Развлекательные телеканалы", Клюква ТВ HD
 https://klukva.mediacdn.ru/cdn/klukva/tracks-v1a1/rewind-10800.ts.m3u8
+
+#EXTINF:-1 tvg-id="lapki-live" tvg-logo="https://epg.iptvx.one/picons/lapki-live.png" group-title="Развлекательные телеканалы", Лапки Live HD
+https://tvset.xz666.duckdns.org/lapki_live_hd/tracks-v1a1a2l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="nostalgia" tvg-logo="https://epg.iptvx.one/picons/nostalgia.png" group-title="Развлекательные телеканалы", Ностальгия
 http://217.113.25.19:6333/play/a027/index.m3u8
@@ -5143,6 +5110,9 @@ https://tvset.xz666.duckdns.org/sts_love/index.m3u8
 
 #EXTINF:-1 tvg-id="super-pl2" tvg-logo="https://epg.iptvx.one/picons/subbota-pl2.png" group-title="Развлекательные телеканалы", Суббота! (+2)
 http://217.114.191.150/Subbota/index.m3u8
+
+#EXTINF:-1 tvg-id="tv3-ru-pl2" tvg-logo="https://epg.iptvx.one/picons/tv3-ru-pl2.png" group-title="Развлекательные телеканалы", ТВ-3 (+2)
+https://tvset.xz666.duckdns.org/tv3/tracks-v1a1a2l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="tv3-ru-pl4" tvg-logo="https://epg.iptvx.one/picons/tv3-ru-pl4.png" group-title="Развлекательные телеканалы", ТВ-3 (+4)
 http://vod.tuva.ru/tv3/index.m3u8
@@ -5231,14 +5201,8 @@ http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 #EXTINF:-1 tvg-id="radost-moya" tvg-logo="https://iptvx.one/picons/radost-moya.png" group-title="Религиозные телеканалы", Радость Моя
 http://217.113.25.19:6333/play/a00b/index.m3u8
 
-#EXTINF:-1 tvg-id="soyuz" tvg-logo="https://epg.iptvx.one/picons/soyuz.png" group-title="Религиозные телеканалы", Союз
-http://185.46.16.239:8000/Soyuz
-
 #EXTINF:-1 tvg-id="soyuz" tvg-logo="https://epg.iptvx.one/picons/soyuz.png" group-title="Религиозные телеканалы", Союз HD
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="spas" tvg-logo="https://epg.iptvx.one/picons/spas.png" group-title="Религиозные телеканалы", Спас
-http://185.46.16.239:8000/Spas
 
 #EXTINF:-1 tvg-id="spas" tvg-logo="https://iptvx.one/picons/spas.png" group-title="Религиозные телеканалы", Спас
 http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
@@ -5429,12 +5393,6 @@ https://e10-ll.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/2.m3u8
 #EXTINF:-1 tvg-id="grozny" tvg-logo="https://epg.iptvx.one/picons/grozny.png" group-title="Российские региональные телеканалы", Грозный HD
 https://e10-ll.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8
 
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://zama95.ru/wp-content/uploads/2023/07/0CB48B81-C8BE-4932-9B3C-370A9E54A626-300x300.jpeg" group-title="Российские региональные телеканалы", ГТРК Вайнах
-https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/chunklist_w1704914917_b646000.m3u8
-
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://zama95.ru/wp-content/uploads/2023/07/0CB48B81-C8BE-4932-9B3C-370A9E54A626-300x300.jpeg" group-title="Российские региональные телеканалы", ГТРК Вайнах
-https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
-
 #EXTINF:-1 tvg-id="gubernia" tvg-logo="https://epg.iptvx.one/picons/gubernia.png" group-title="Российские региональные телеканалы", Губерния HD (Хабаровск)
 https://media1.gubernia.com/hls/live.m3u8
 
@@ -5528,17 +5486,11 @@ https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Российские региональные телеканалы", Медиа 15 HD
 http://185.46.48.18/media15/index.m3u8
 
-#EXTINF:-1 tvg-id="millet" tvg-logo="https://epg.iptvx.one/picons/millet.png" group-title="Российские региональные телеканалы", Миллет HD
-http://live.trkmillet.ru/millet/index.m3u8
-
 #EXTINF:-1 tvg-id="mir-belogoria" tvg-logo="https://epg.iptvx.one/picons/mir-belogoria.png" group-title="Российские региональные телеканалы", Мир Белогорья HD
 http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 
 #EXTINF:-1 tvg-id="mir-belogoria" tvg-logo="https://epg.iptvx.one/picons/mir-belogoria.png" group-title="Российские региональные телеканалы", Мир Белогорья HD
 http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
-
-#EXTINF:-1 tvg-id="mitv-ustilimsk" tvg-logo="https://epg.iptvx.one/picons/mitv-ustilimsk.png" group-title="Российские региональные телеканалы", МИТВ (Усть-Илимск)
-http://193.33.233.109:9000/tv
 
 #EXTINF:-1 tvg-id="mordovia-24" tvg-logo="https://epg.iptvx.one/picons/mordovia-24.png" group-title="Российские региональные телеканалы", Мордовия 24 HD
 http://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/playlist.m3u8
@@ -5572,9 +5524,6 @@ http://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="nts-sevastopol" tvg-logo="https://epg.iptvx.one/picons/nts-sevastopol.png" group-title="Российские региональные телеканалы", НТС HD (Севастополь)
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="otr" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="Российские региональные телеканалы", Общественное Телевидение России (Кубань)
-http://185.46.16.239:8000/OTR
 
 #EXTINF:-1 tvg-id="otr" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="Российские региональные телеканалы", Общественное Телевидение России (Майкоп)
 https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
@@ -5681,17 +5630,11 @@ http://online-video.rbc.ru/chr/index.m3u8
 #EXTINF:-1 tvg-id="region67" tvg-logo="https://epg.iptvx.one/picons/region67.png" group-title="Российские региональные телеканалы", Регион 67
 http://212.3.155.126:8181/udp/233.67.67.177:5510
 
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Российские региональные телеканалы", Россия 1 (Кубань)
-http://185.46.16.239:8000/Rossiya_1
-
 #EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Российские региональные телеканалы", Россия 1 (Майкоп)
 https://flussonic.mkpnet.ru/tv-d696bdfd6a0e4373/video.m3u8
 
 #EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Российские региональные телеканалы", Россия 1 (Санкт-Петербург)
 http://5.188.221.43:8080/play/rossiya_1
-
-#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Российские региональные телеканалы", Россия 24 (Кубань)
-http://185.46.16.239:8000/Rossiya_24
 
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Российские региональные телеканалы", Россия 24 (Майкоп)
 https://flussonic.mkpnet.ru/tv-6c5b49dbcf811fc6/video.m3u8
@@ -5783,9 +5726,6 @@ http://air.tvk6.ru/tvk/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tvn-novokuzneck" tvg-logo="https://epg.iptvx.one/picons/tvn-novokuzneck.png" group-title="Российские региональные телеканалы", ТВН (Новокузнецк)
 https://tvn-tv.ru:81/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="teotv" tvg-logo="https://epg.iptvx.one/picons/teotv.png" group-title="Российские региональные телеканалы", Тео-ТВ HD
-https://stream.teotv.ru/live/site360/playlist.m3u8
-
 #EXTINF:-1 tvg-id="trk-ryazan" tvg-logo="https://epg.iptvx.one/picons/trk-ryazan.png" group-title="Российские региональные телеканалы", ТКР HD (Рязань)
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
 
@@ -5846,6 +5786,9 @@ http://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/tracks-v2a1/mono.m3u8
 #EXTINF:-1 tvg-id="yakutia24" tvg-logo="https://epg.iptvx.one/picons/yakutia24.png" group-title="Российские региональные телеканалы", Якутия 24 HD
 http://live-saha.cdnvideo.ru/saha/yak24rtmp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="vremia-arktiki" tvg-logo="https://epg.iptvx.one/picons/vremia-arktiki.png" group-title="Российские региональные телеканалы", Ямал 1 HD
+https://stream.yamal1.ru/hls/live/stream.m3u8
+
 #EXTINF:-1 tvg-id="yamal-region" tvg-logo="https://epg.iptvx.one/picons/yamal-region.png" group-title="Российские региональные телеканалы", Ямал-Регион
 https://bl.webcaster.pro/media/playlist/free_eb0182bd41004b93570aa08119ad9151/4_97090908/480p/5b7cf483e6b0ccafcd0c6e9052677dbc/4846138545.m3u8?live=15&ref=https://yamal-media.ru/
 
@@ -5857,6 +5800,12 @@ http://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="pervy-yaroslavsky" tvg-logo="https://epg.iptvx.one/picons/pervy-yaroslavsky.png" group-title="Российские региональные телеканалы", ЯПервый HD (Ярославль)
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://cdn.ruwiki.ru/ruwiki/files/thumb/d/da/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B_%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D0%BC.svg/600px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B_%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D0%BC.svg.png" group-title="Смотрим", Smotrim Test
+https://stream.smotrim.ru/hls2/givc9/playlist_3.m3u8
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://cdn.ruwiki.ru/ruwiki/files/thumb/d/da/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B_%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D0%BC.svg/600px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B_%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D0%BC.svg.png" group-title="Смотрим", Smotrim Test HD
+https://stream.smotrim.ru/hls2/givc9/playlist_5.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://logo-teka.com/wp-content/uploads/2025/09/vesti-icon-logo.png" group-title="Смотрим", Vesti Test
 https://stream.smotrim.ru/hls2/givc11_hd/playlist_3.m3u8
@@ -5887,6 +5836,9 @@ http://stream.smotrim.ru/hls/karusel/playlist_3.m3u8
 
 #EXTINF:-1 tvg-id="moskva-24" tvg-logo="https://epg.iptvx.one/picons/moskva-24.png" group-title="Смотрим", Москва 24
 http://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
+
+#EXTINF:-1 tvg-id="moskva-24" tvg-logo="https://epg.iptvx.one/picons/moskva-24.png" group-title="Смотрим", Москва 24 HD
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
 
 #EXTINF:-1 tvg-id="doverie" tvg-logo="https://epg.iptvx.one/picons/doverie.png" group-title="Смотрим", Москва Доверие
 http://stream.smotrim.ru/hls/doverie/playlist_3.m3u8
@@ -6099,9 +6051,6 @@ http://213.91.179.28:8000/play/a048
 http://176.113.48.221:8986/63
 
 #EXTINF:-1 tvg-id="box-tv" tvg-logo="https://epg.iptvx.one/picons/box-tv.png" group-title="Спортивные телеканалы", Бокс ТВ
-http://185.46.16.239:8000/Eurosport_1
-
-#EXTINF:-1 tvg-id="box-tv" tvg-logo="https://epg.iptvx.one/picons/box-tv.png" group-title="Спортивные телеканалы", Бокс ТВ
 http://217.113.25.19:6333/play/a03h/index.m3u8
 
 #EXTINF:-1 tvg-id="box-tv" tvg-logo="https://epg.iptvx.one/picons/box-tv.png" group-title="Спортивные телеканалы", Бокс ТВ
@@ -6119,23 +6068,11 @@ https://fontvlive.mediacdn.ru/stream/fontv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="kxl" tvg-logo="https://epg.iptvx.one/picons/kxl.png" group-title="Спортивные телеканалы", КХЛ
 http://85.117.61.84/khl/index.m3u8
 
-#EXTINF:-1 tvg-id="match-arena" tvg-logo="https://epg.iptvx.one/picons/match-arena.png" group-title="Спортивные телеканалы", Матч! Арена
-http://185.46.16.239:8000/Match_Arena
-
-#EXTINF:-1 tvg-id="match-igra" tvg-logo="https://epg.iptvx.one/picons/match-igra.png" group-title="Спортивные телеканалы", Матч! Игра
-http://185.46.16.239:8000/Match_Igra
-
 #EXTINF:-1 tvg-id="match-premier" tvg-logo="https://epg.iptvx.one/picons/match-premiere.png" group-title="Спортивные телеканалы", Матч! Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 
-#EXTINF:-1 tvg-id="match-nash-sport" tvg-logo="https://epg.iptvx.one/picons/match-strana.png" group-title="Спортивные телеканалы", Матч! Страна
-http://185.46.16.239:8000/Match_Nash_Sport
-
 #EXTINF:-1 tvg-id="match-tv" tvg-logo="https://epg.iptvx.one/picons/match-tv.png" group-title="Спортивные телеканалы", Матч! ТВ
 http://31.131.141.195:8000/play/1030/index.m3u8
-
-#EXTINF:-1 tvg-id="match-football1" tvg-logo="https://epg.iptvx.one/picons/match-football1.png" group-title="Спортивные телеканалы", Матч! Футбол 1
-http://91.201.172.14:35002
 
 #EXTINF:-1 tvg-id="match-football1" tvg-logo="https://epg.iptvx.one/picons/match-football1.png" group-title="Спортивные телеканалы", Матч! Футбол 1
 http://217.113.25.19:6333/play/a037/index.m3u8
@@ -6205,9 +6142,6 @@ http://origin5.mediacdn.ru/live/shoppinglivedist/index.m3u8
 
 #EXTINF:-1 tvg-id="shopping-live" tvg-logo="https://epg.iptvx.one/picons/shopping-live.png" group-title="Телемагазины", Shopping Live HD
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://images.iptv.rt.ru/images/ch4dmdrmhk079s3jq1v0.png" group-title="Телемагазины", Витрина ТВ
-http://v4.proofix.ru/vitrina-live/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="http://images.iptv.rt.ru/images/ch4dmdrmhk079s3jq1v0.png" group-title="Телемагазины", Витрина ТВ HD
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
@@ -6335,8 +6269,8 @@ http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="bollywood-hd" tvg-logo="https://epg.iptvx.one/picons/bollywood-hd.png" group-title="Фильмовые и сериальные телеканалы", Bollywood HD
 http://176.113.48.221:8986/71
 
-#EXTINF:-1 tvg-id="cinema-ru" tvg-logo="https://epg.iptvx.one/picons/cinema-ru.png" group-title="Фильмовые и сериальные телеканалы", Cinema
-http://185.46.16.239:8000/Cinema
+#EXTINF:-1 tvg-id="cinema-ru" tvg-logo="https://epg.iptvx.one/picons/cinema-ru.png" group-title="Фильмовые и сериальные телеканалы", Cinema HD
+https://tvset.xz666.duckdns.org/cinema_hd/tracks-v1a1a2l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="cinema-ru" tvg-logo="https://epg.iptvx.one/picons/cinema-ru.png" group-title="Фильмовые и сериальные телеканалы", Cinema International
 http://85.117.61.84/cinema/index.m3u8
@@ -6399,13 +6333,7 @@ http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 http://217.113.25.19:6333/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-id="vip-megahit" tvg-logo="https://epg.iptvx.one/picons/vip-megahit.png" group-title="Фильмовые и сериальные телеканалы", viju+ Megahit HD
-http://185.46.16.239:8000/VIP_Megahit
-
-#EXTINF:-1 tvg-id="vip-megahit" tvg-logo="https://epg.iptvx.one/picons/vip-megahit.png" group-title="Фильмовые и сериальные телеканалы", viju+ Megahit HD
 http://217.113.25.19:6333/play/a00j/index.m3u8
-
-#EXTINF:-1 tvg-id="vip-premiere" tvg-logo="https://epg.iptvx.one/picons/vip-premiere.png" group-title="Фильмовые и сериальные телеканалы", viju+ Premiere HD
-http://185.46.16.239:8000/VIP_Premiere
 
 #EXTINF:-1 tvg-id="vip-premiere" tvg-logo="https://epg.iptvx.one/picons/vip-premiere.png" group-title="Фильмовые и сериальные телеканалы", viju+ Premiere HD
 http://217.113.25.19:6333/play/a00i/index.m3u8
@@ -6441,13 +6369,7 @@ https://tvset.xz666.duckdns.org/dom_kino_premium_hd/index.m3u8
 http://217.113.25.19:6333/play/a01k/index.m3u8
 
 #EXTINF:-1 tvg-id="evrokino" tvg-logo="https://epg.iptvx.one/picons/eurokino.png" group-title="Фильмовые и сериальные телеканалы", Еврокино
-http://185.46.16.239:8000/Yevrokino
-
-#EXTINF:-1 tvg-id="evrokino" tvg-logo="https://epg.iptvx.one/picons/eurokino.png" group-title="Фильмовые и сериальные телеканалы", Еврокино
 http://217.113.25.19:6333/play/a03o/index.m3u8
-
-#EXTINF:-1 tvg-id="illuzion-plus" tvg-logo="https://epg.iptvx.one/picons/illuzion-plus.png" group-title="Фильмовые и сериальные телеканалы", Иллюзион+
-http://185.46.16.239:8000/Illyuzion+
 
 #EXTINF:-1 tvg-id="illuzion-plus" tvg-logo="https://epg.iptvx.one/picons/illuzion-plus.png" group-title="Фильмовые и сериальные телеканалы", Иллюзион+
 http://217.113.25.19:6333/play/a01t/index.m3u8
@@ -6474,16 +6396,10 @@ http://185.121.1.163:8083/Kineko/index.m3u8
 http://176.113.48.221:8986/115
 
 #EXTINF:-1 tvg-id="kino-tv" tvg-logo="https://epg.iptvx.one/picons/kino-tv.png" group-title="Фильмовые и сериальные телеканалы", Кино ТВ
-http://185.46.16.239:8000/Kino_TV
-
-#EXTINF:-1 tvg-id="kino-tv" tvg-logo="https://epg.iptvx.one/picons/kino-tv.png" group-title="Фильмовые и сериальные телеканалы", Кино ТВ
 http://185.121.1.163:8083/KinoTV/index.m3u8
 
 #EXTINF:-1 tvg-id="kino-tv" tvg-logo="https://epg.iptvx.one/picons/kino-tv.png" group-title="Фильмовые и сериальные телеканалы", Кино ТВ
 http://vod.tuva.ru/kinotv/index.m3u8
-
-#EXTINF:-1 tvg-id="kinokomedia" tvg-logo="https://epg.iptvx.one/picons/kinokomedia.png" group-title="Фильмовые и сериальные телеканалы", Кинокомедия
-http://185.46.16.239:8000/Fox_HD
 
 #EXTINF:-1 tvg-id="kinokomedia" tvg-logo="https://epg.iptvx.one/picons/kinokomedia.png" group-title="Фильмовые и сериальные телеканалы", Кинокомедия
 http://176.113.48.221:8986/113
@@ -6499,9 +6415,6 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://smotret.tv/images/kino-menyu.webp" group-title="Фильмовые и сериальные телеканалы", Киноменю HD
 http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
-
-#EXTINF:-1 tvg-id="kinomiks" tvg-logo="https://epg.iptvx.one/picons/kinomiks.png" group-title="Фильмовые и сериальные телеканалы", Киномикс
-http://185.46.16.239:8000/Fox_Life_HD
 
 #EXTINF:-1 tvg-id="kinomiks" tvg-logo="https://epg.iptvx.one/picons/kinomiks.png" group-title="Фильмовые и сериальные телеканалы", Киномикс
 http://185.121.1.163:8083/Kinomiks/index.m3u8
@@ -6554,7 +6467,7 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="mosfilm" tvg-logo="https://epg.iptvx.one/picons/mosfilm.png" group-title="Фильмовые и сериальные телеканалы", Мосфильм. Золотая коллекция
 http://85.117.61.84/mosfilm/index.m3u8
 
-#EXTINF:-1 tvg-id="mosfilm" tvg-logo="https://epg.iptvx.one/picons/mosfilm.png" group-title="Фильмовые и сериальные телеканалы", Мосфильм. Золотая коллекция HD
+#EXTINF:-1 tvg-id="mosfilm-pl2" tvg-logo="https://epg.iptvx.one/picons/mosfilm-pl2.png" group-title="Фильмовые и сериальные телеканалы", Мосфильм. Золотая коллекция HD (+2)
 https://tvset.xz666.duckdns.org/mosfilm_hd/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="muzhskoe-kino" tvg-logo="https://epg.iptvx.one/picons/muzhskoe-kino.png" group-title="Фильмовые и сериальные телеканалы", Мужское кино
@@ -6562,9 +6475,6 @@ http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="muzhskoe-kino" tvg-logo="https://epg.iptvx.one/picons/muzhskoe-kino.png" group-title="Фильмовые и сериальные телеканалы", Мужское кино
 http://176.113.48.221:8986/136
-
-#EXTINF:-1 tvg-id="nashe-novoe-kino" tvg-logo="https://epg.iptvx.one/picons/nashe-novoe-kino.png" group-title="Фильмовые и сериальные телеканалы", Наше новое кино
-http://185.46.16.239:8000/Nickelodeon
 
 #EXTINF:-1 tvg-id="nashe-novoe-kino" tvg-logo="https://epg.iptvx.one/picons/nashe-novoe-kino.png" group-title="Фильмовые и сериальные телеканалы", Наше новое кино
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
@@ -6590,6 +6500,9 @@ https://tvset.xz666.duckdns.org/patriot/index.m3u8
 #EXTINF:-1 tvg-id="pobeda" tvg-logo="https://epg.iptvx.one/picons/pobeda.png" group-title="Фильмовые и сериальные телеканалы", Победа
 https://streaming.thestream.cyou/live/43.m3u8
 
+#EXTINF:-1 tvg-id="pobeda" tvg-logo="https://epg.iptvx.one/picons/pobeda.png" group-title="Фильмовые и сериальные телеканалы", Победа HD
+https://tvset.xz666.duckdns.org/pobeda_hd/tracks-v1a1a2l1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-id="rodnoe-kino" tvg-logo="https://epg.iptvx.one/picons/rodnoe-kino.png" group-title="Фильмовые и сериальные телеканалы", Родное кино
 http://217.113.25.19:6333/play/a01y/index.m3u8
 
@@ -6603,13 +6516,7 @@ http://176.113.48.221:8986/44
 http://176.113.48.221:8986/45
 
 #EXTINF:-1 tvg-id="russky-illuzion" tvg-logo="https://epg.iptvx.one/picons/russky-illuzion.png" group-title="Фильмовые и сериальные телеканалы", Русский иллюзион
-http://185.46.16.239:8000/Russkiy_Illyuzion
-
-#EXTINF:-1 tvg-id="russky-illuzion" tvg-logo="https://epg.iptvx.one/picons/russky-illuzion.png" group-title="Фильмовые и сериальные телеканалы", Русский иллюзион
 http://217.113.25.19:6333/play/a01o/index.m3u8
-
-#EXTINF:-1 tvg-id="russky-roman" tvg-logo="https://epg.iptvx.one/picons/russky-roman.png" group-title="Фильмовые и сериальные телеканалы", Русский роман
-http://185.46.16.239:8000/Russkiy_roman
 
 #EXTINF:-1 tvg-id="russky-roman" tvg-logo="https://epg.iptvx.one/picons/russky-roman.png" group-title="Фильмовые и сериальные телеканалы", Русский роман
 http://85.117.61.84/rusroman/index.m3u8
