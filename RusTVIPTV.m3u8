@@ -4229,7 +4229,7 @@ http://31.131.141.195:8000/play/2100/index.m3u8
 #EXTINF:-1 tvg-id="la-minor" tvg-logo="https://epg.iptvx.one/picons/la-minor.png" group-title="Музыкальные телеканалы", Музыка Live
 http://176.113.48.221:8986/84
 
-#EXTINF:-1 tvg-id="muzyka-pervogo" tvg-logo="https://epg.iptvx.one/picons/muzyka-pervogo.png" group-title="Музыкальные телеканалы", Музыка Первого
+#EXTINF:-1 tvg-id="muzyka-pervogo" tvg-logo="https://epg.iptvx.one/picons/muzyka-pervogo.png" group-title="Музыкальные телеканалы", Музыка Первого HD
 https://tvset.xz666.duckdns.org/muz-one/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="muzyka-pervogo" tvg-logo="https://epg.iptvx.one/picons/muzyka-pervogo.png" group-title="Музыкальные телеканалы", Музыка Первого International
