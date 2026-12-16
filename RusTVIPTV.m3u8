@@ -4454,9 +4454,6 @@ http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://cdn.руни.рф/images/8/85/%D0%9E%D0%BF%D0%BB%D0%BE%D1%82_%D0%A2%D0%92_%28%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%2C_%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B8%D0%B9%29.png" group-title="Новороссия", Оплот
 http://31.131.139.253:9002/oplot_hd/index.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://cdn.руни.рф/images/8/85/%D0%9E%D0%BF%D0%BB%D0%BE%D1%82_%D0%A2%D0%92_%28%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%2C_%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B8%D0%B9%29.png" group-title="Новороссия", Оплот
-http://31.131.139.253:9002/oplot_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Новороссия", Оплот 2
 http://31.131.139.253:9002/oplot2/index.m3u8
 
