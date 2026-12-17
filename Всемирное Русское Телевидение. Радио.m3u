@@ -122,7 +122,7 @@ http://vmg33.ru:8000/lovemskmain
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://cdn.ruwiki.ru/ruwiki/files/thumb/2/23/Love_radio_logo.png/170px-Love_radio_logo.png" group-title="Россия", Love Radio (Брянск)
 http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_love_128_reg_80933
 
-#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Logo-b6f7b5.jpg/960px-Logo-b6f7b5.jpg" group-title="Россия", Maximum
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Maximum
 http://maximum.hostingradio.ru/maximum96.aacp
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", MCM HD (Иркутск)
@@ -214,6 +214,9 @@ http://povd.hostingradio.ru/povd128.aacp
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="http://s.rbk.ru/v1_companies_s3/media/trademarks/aa92eeee-f6ca-4a7d-a288-066f7880373b.jpg" group-title="Россия", Песни от всей души
 https://hls-01-povd.hostingradio.ru/povd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Пи FM (Кострома)
+https://air.pro.radio.fm/pifm_kstr
 
 #EXTINF:-1 tvg-id="no_epg_radio" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Россия", Приморская волна (Находка)
 http://inhold.org:8000/primvolna-nhk
