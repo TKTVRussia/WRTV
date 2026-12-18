@@ -3098,6 +3098,9 @@ https://dash3.antik.sk/live/duck_tv/index.m3u8
 #EXTINF:-1 tvg-id="ducktv-plus" tvg-logo="https://epg.iptvx.one/picons/ducktv-plus.png" group-title="Детские телеканалы", Duck TV Plus HD
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
 
+#EXTINF:-1 tvg-id="familyjam" tvg-logo="https://epg.iptvx.one/picons/familyjam.png" group-title="Познавательные телеканалы", FamilyJam
+http://217.113.25.19:6333/play/a01j/index.m3u8
+
 #EXTINF:-1 tvg-id="familyjam" tvg-logo="https://epg.iptvx.one/picons/familyjam.png" group-title="Детские телеканалы", FamilyJam HD
 http://88.218.242.237:8001/FamilyJam_HD
 
@@ -5127,7 +5130,7 @@ http://176.113.48.221:8986/145
 https://tvset.xz666.duckdns.org/zoo_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="istoria" tvg-logo="https://epg.iptvx.one/picons/istoria.png" group-title="Познавательные телеканалы", История
-http://217.113.25.19:6333/play/a01j/index.m3u8
+https://tvset.xz666.duckdns.org/istoriya/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="kongresstv" tvg-logo="https://epg.iptvx.one/picons/kongresstv.png" group-title="Познавательные телеканалы", Конгресс ТВ
 https://live-4.otcnet.ru/504/135/480p/index.m3u8
