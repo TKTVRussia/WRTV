@@ -5093,6 +5093,9 @@ http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 #EXTINF:-1 tvg-id="ntv-pravo" tvg-logo="https://epg.iptvx.one/picons/ntv-pravo.png" group-title="Познавательные телеканалы", НТВ Право
 http://217.113.25.19:6333/play/a03n/index.m3u8
 
+#EXTINF:-1 tvg-id="ntv-pravo" tvg-logo="https://epg.iptvx.one/picons/ntv-pravo.png" group-title="Познавательные телеканалы", НТВ Право
+http://cdn.dommir.top:9290/NTV_Pravo_RU/tracks-v1a1/mono.m3u8?token=njQ2UNLc50
+
 #EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://epg.iptvx.one/picons/ntv-style.png" group-title="Познавательные телеканалы", НТВ Стиль жизни
 http://217.113.25.19:6333/play/a045/index.m3u8
 
