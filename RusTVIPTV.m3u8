@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz,https://oneitv.cfd/epg.xml"
 #EXTINF:-1 tvg-id="2na2" tvg-logo="https://epg.iptvx.one/picons/2na2.png" group-title="Antenna", 2х2
 https://de-04.smotret-televizor.sbs/live/6dwzZFFzNX7Xkm35.m3u8
 
