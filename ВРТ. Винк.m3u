@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
 #EXTINF:-1 tvg-id="2na2" tvg-logo="https://epg.iptvx.one/picons/2na2.png" group-title="Основные", 2х2
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
 
@@ -100,6 +100,9 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8?version=2&offset=-
 
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="Основные", НТВ
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
+
+#EXTINF:-1 tvg-id="ntv-pl1" tvg-logo="https://epg.iptvx.one/picons/ntv-pl1.png" group-title="Основные", НТВ (+1)
+http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_NTV/variant.m3u8
 
 #EXTINF:-1 tvg-id="ntv-pl2" tvg-logo="https://epg.iptvx.one/picons/ntv-pl2.png" group-title="Основные", НТВ (+2)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_2/variant.m3u8
@@ -206,7 +209,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
 #EXTINF:-1 tvg-id="rossia1-pl7" tvg-logo="https://epg.iptvx.one/picons/rossia1-pl7.png" group-title="Основные", Россия 1 (+7)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_7/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Основные", Россия 1 (-1)
+#EXTINF:-1 tvg-id="rossia1-m1" tvg-logo="https://epg.iptvx.one/picons/rossia1-m1.png" group-title="Основные", Россия 1 (-1)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8?version=2&offset=-3600
 
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Основные", Россия 24
@@ -296,7 +299,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
 #EXTINF:-1 tvg-id="super-pl7" tvg-logo="https://epg.iptvx.one/picons/subbota-pl7.png" group-title="Основные", Суббота! (+7)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
 
-#EXTINF:-1 tvg-id="super" tvg-logo="https://epg.iptvx.one/picons/subbota.png" group-title="Основные", Суббота! (-1)
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/subbota.png" group-title="Основные", Суббота! (-1)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8?version=2&offset=-3600
 
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Основные", ТВ Центр
@@ -509,7 +512,7 @@ http://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R03_ABAKAN24_ABKN/variant.m3u8
 #EXTINF:-1 tvg-id="aist" tvg-logo="https://epg.iptvx.one/picons/aist.png" group-title="Региональные", Аист HD (Иркутск)
 http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_IRK_AIST/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/aktis24.png" group-title="Региональные", Актис 24 HD (Ангарск)
+#EXTINF:-1 tvg-id="aktis24" tvg-logo="https://epg.iptvx.one/picons/aktis24.png" group-title="Региональные", Актис 24 HD (Ангарск)
 https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R02_SIB_IRK_ANGK_AKTIS24/variant.m3u8
 
 #EXTINF:-1 tvg-id="aktis" tvg-logo="https://epg.iptvx.one/picons/aktis.png" group-title="Региональные", Актис HD (Ангарск)
@@ -517,9 +520,6 @@ http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AKTIS/variant.m3u8
 
 #EXTINF:-1 tvg-id="almazny-kray" tvg-logo="https://epg.iptvx.one/picons/almazny-kray.png" group-title="Региональные", Алмазный край HD
 https://s34351.cdn.ngenix.net/hls/CH_R14_ALMAZNYJKRAJHD/variant.m3u8
-
-#EXTINF:-1 tvg-id="1obl-blagoveschensk" tvg-logo="https://epg.iptvx.one/picons/1obl-blagoveschensk.png" group-title="Региональные", Амурское областное телевидение
-http://s84942.cdn.ngenix.net/hls/CH_R28_OTT_DV_BLAG_AOT/variant.m3u8
 
 #EXTINF:-1 tvg-id="anzherskoetv" tvg-logo="https://epg.iptvx.one/picons/anzherskoetv.png" group-title="Региональные", Анжерское ТВ (Анжеро-Судженск)
 http://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_ANGERSKTV/variant.m3u8
@@ -623,17 +623,11 @@ http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
 #EXTINF:-1 tvg-id="vostochnyj-ekspress" tvg-logo="https://epg.iptvx.one/picons/vostochnyj-ekspress.png" group-title="Региональные", Восточный экспресс HD (Миасс)
 http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_VOSTEXPRESS/variant.m3u8
 
-#EXTINF:-1 tvg-id="vot-tv" tvg-logo="https://epg.iptvx.one/picons/vot-tv.png" group-title="Региональные", ВОТ ТВ HD (Липецк)
-http://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8
-
 #EXTINF:-1 tvg-id="vtk-argus" tvg-logo="https://epg.iptvx.one/picons/vtk-argus.png" group-title="Региональные", ВТК 41 Аргус HD (Воронеж)
 http://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
 
 #EXTINF:-1 tvg-id="vyborg-tv" tvg-logo="https://epg.iptvx.one/picons/vyborg-tv.png" group-title="Региональные", Выборг ТВ HD (Выборг)
 http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_VMK/variant.m3u8
-
-#EXTINF:-1 tvg-id="gorod24" tvg-logo="https://epg.iptvx.one/picons/gorod24.png" group-title="Региональные", Город 24
-http://s84942.cdn.ngenix.net/hls/CH_R28_OTT_DV_BLAG_GOROD24/variant.m3u8
 
 #EXTINF:-1 tvg-id="gorod" tvg-logo="https://epg.iptvx.one/picons/gorod.png" group-title="Региональные", Город! (Рязань)
 http://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R02_GOROD/variant.m3u8
@@ -662,7 +656,7 @@ https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_DAY24_NVKB/variant.m3u8
 #EXTINF:-1 tvg-id="dzenzhinsk-tv" tvg-logo="https://epg.iptvx.one/picons/dzenzhinsk-tv.png" group-title="Региональные", Дзержинск ТВ HD
 http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_DZERZHINSK/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/dimgrad24.png" group-title="Региональные", ДимГрад 24 HD (Димитровград)
+#EXTINF:-1 tvg-id="dimgrad24" tvg-logo="https://epg.iptvx.one/picons/dimgrad24.png" group-title="Региональные", ДимГрад 24 HD (Димитровград)
 https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_DIMGRAD/variant.m3u8
 
 #EXTINF:-1 tvg-id="domashny" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="Региональные", Домашний (Белгород)
@@ -680,7 +674,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY/variant.m3u8
 #EXTINF:-1 tvg-id="domashny" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="Региональные", Домашний (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="Региональные", Домашний (Калининград)
+#EXTINF:-1 tvg-id="domashny" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="Региональные", Домашний (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY/variant.m3u8
+
+#EXTINF:-1 tvg-id="domashny" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="Региональные", Домашний (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY/variant.m3u8
 
 #EXTINF:-1 tvg-id="domashny" tvg-logo="https://epg.iptvx.one/picons/domashny.png" group-title="Региональные", Домашний (Краснодар)
@@ -728,7 +725,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA/variant.m3u8
 #EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Региональные", Звезда (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Региональные", Звезда (Калининград)
+#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Региональные", Звезда (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA/variant.m3u8
+
+#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Региональные", Звезда (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA/variant.m3u8
 
 #EXTINF:-1 tvg-id="zvezda" tvg-logo="https://epg.iptvx.one/picons/zvezda.png" group-title="Региональные", Звезда (Краснодар)
@@ -800,13 +800,13 @@ http://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_ISTOKI/variant.m3u8
 #EXTINF:-1 tvg-id="kavkaz24" tvg-logo="https://epg.iptvx.one/picons/kavkaz24.png" group-title="Региональные", Кавказ 24
 http://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_KAVKAZ24/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://калмыкия24.рф/assets/logo-main-cropped.png" group-title="Региональные", Калмыкия 24 HD
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Региональные", Калмыкия 24 HD
 https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R06_KALMYKIYA24/variant.m3u8
 
 #EXTINF:-1 tvg-id="kamcha-1" tvg-logo="https://epg.iptvx.one/picons/kamcha-1.png" group-title="Региональные", Камчатка 1 HD
 https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_KAMCHATKA/variant.m3u8
 
-#EXTINF:-1 tvg-id="karibu" tvg-logo="https://epg.iptvx.one/picons/karibu.png" group-title="Региональные", Карибу (Магадан)
+#EXTINF:-1 tvg-id="karibu" tvg-logo="https://epg.iptvx.one/picons/karibu.png" group-title="Региональные", Карибу HD (Магадан)
 https://s20441.cdn.ngenix.net/hls/CH_R49_OTTKARIBU/variant.m3u8
 
 #EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Региональные", Карусель (Белгород)
@@ -824,7 +824,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL/variant.m3u8
 #EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Региональные", Карусель (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Региональные", Карусель (Калининград)
+#EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Региональные", Карусель (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL/variant.m3u8
+
+#EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Региональные", Карусель (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL/variant.m3u8
 
 #EXTINF:-1 tvg-id="karusel" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Региональные", Карусель (Краснодарский край)
@@ -911,7 +914,10 @@ https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2/variant.m3u8
 #EXTINF:-1 tvg-id="match-tv" tvg-logo="https://epg.iptvx.one/picons/match-tv.png" group-title="Региональные", Матч! ТВ (Волгоградская область)
 https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/match-tv.png" group-title="Региональные", Матч! ТВ (Калининград)
+#EXTINF:-1 tvg-id="match-tv" tvg-logo="https://epg.iptvx.one/picons/match-tv.png" group-title="Региональные", Матч! ТВ (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIA2/variant.m3u8
+
+#EXTINF:-1 tvg-id="match-tv" tvg-logo="https://epg.iptvx.one/picons/match-tv.png" group-title="Региональные", Матч! ТВ (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2/variant.m3u8
 
 #EXTINF:-1 tvg-id="match-tv" tvg-logo="https://epg.iptvx.one/picons/match-tv.png" group-title="Региональные", Матч! ТВ (Краснодар)
@@ -941,7 +947,7 @@ http://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R02_MIR/variant.m3u8
 #EXTINF:-1 tvg-id="mir" tvg-logo="https://epg.iptvx.one/picons/mir.png" group-title="Региональные", Мир (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_MIR_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/mir.png" group-title="Региональные", Мир (Калининград)
+#EXTINF:-1 tvg-id="mir" tvg-logo="https://epg.iptvx.one/picons/mir.png" group-title="Региональные", Мир (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R02_MIR_KLNG_FILIAL/variant.m3u8
 
 #EXTINF:-1 tvg-id="mir" tvg-logo="https://epg.iptvx.one/picons/mir.png" group-title="Региональные", Мир (Краснодар)
@@ -1001,9 +1007,6 @@ http://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R03_METR/variant.m3u8
 #EXTINF:-1 tvg-id="nashi-goroda" tvg-logo="https://epg.iptvx.one/picons/nashi-goroda.png" group-title="Региональные", Наши Города HD (Когалым)
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NGOR_URAL_SUR/variant.m3u8
 
-#EXTINF:-1 tvg-id="saxa" tvg-logo="https://epg.iptvx.one/picons/saxa.png" group-title="Региональные", НВК Саха HD
-https://s34351.cdn.ngenix.net/hls/CH_R03_OTT_DV_YKT_NVC_OTT/variant.m3u8
-
 #EXTINF:-1 tvg-id="next-tv" tvg-logo="https://epg.iptvx.one/picons/next-tv.png" group-title="Региональные", Некст ТВ HD (Нефтекамск)
 http://s45177.cdn.ngenix.net/hls/CH_R01_NEXTTV/variant.m3u8
 
@@ -1015,6 +1018,9 @@ http://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_KALUGA_NIKA/variant.
 
 #EXTINF:-1 tvg-id="nnt" tvg-logo="https://epg.iptvx.one/picons/nnt.png" group-title="Региональные", ННТ (Махачкала)
 http://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_NNT/variant.m3u8
+
+#EXTINF:-1 tvg-id="nntv" tvg-logo="https://epg.iptvx.one/picons/nntv.png" group-title="Региональные", ННТВ HD (Нижний Новгород)
+http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R02_NNTV/variant.m3u8
 
 #EXTINF:-1 tvg-id="novgorodskoe-obl-tv" tvg-logo="https://epg.iptvx.one/picons/novgorodskoe-obl-tv.png" group-title="Региональные", Новгородское Областное Телевидение HD
 http://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
@@ -1052,7 +1058,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="Региональные", НТВ (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R03_NTV_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="Региональные", НТВ (Калининград)
+#EXTINF:-1 tvg-id="ntv-pl2" tvg-logo="https://epg.iptvx.one/picons/ntv-pl2.png" group-title="Региональные", НТВ (Екатеринбург)
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R03_OTT_NTV_URAL_EKT/variant.m3u8
+
+#EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="Региональные", НТВ (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
 
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://epg.iptvx.one/picons/ntv.png" group-title="Региональные", НТВ (Москва)
@@ -1082,7 +1091,7 @@ http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R03_NTK_ZEL/variant.m3u8
 #EXTINF:-1 tvg-id="xamdan-kalm24" tvg-logo="https://epg.iptvx.one/picons/xamdan-kalm24.png" group-title="Региональные", НТК HD (Элиста)
 http://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ELISTA_HAMDAN/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/ntm.png" group-title="Региональные", НТМ (Мордовия)
+#EXTINF:-1 tvg-id="ntm" tvg-logo="https://epg.iptvx.one/picons/ntm.png" group-title="Региональные", НТМ (Мордовия)
 http://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R01_NTM/variant.m3u8
 
 #EXTINF:-1 tvg-id="nts-irkutsk" tvg-logo="https://epg.iptvx.one/picons/nts-irkutsk.png" group-title="Региональные", НТС HD (Иркутск)
@@ -1139,8 +1148,11 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_OTR_VLGOB/variant.m3u8
 #EXTINF:-1 tvg-id="otr-pl4" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="Региональные", ОТР (Екатеринбург)
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_OTR_EKT/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="Региональные", ОТР (Иркутск)
+#EXTINF:-1 tvg-id="otr" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="Региональные", ОТР (Иркутск)
 http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_IRK_OTR/variant.m3u8
+
+#EXTINF:-1 tvg-id="otr" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="Региональные", ОТР (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R01_OTR/variant.m3u8
 
 #EXTINF:-1 tvg-id="otr" tvg-logo="https://epg.iptvx.one/picons/otr.png" group-title="Региональные", ОТР (Калининград)
 http://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_OTR_KLNG_FILIAL/variant.m3u8
@@ -1190,7 +1202,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R03_1TV/variant.m3u8
 #EXTINF:-1 tvg-id="pervy" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="Региональные", Первый канал (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R03_1TV_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="Региональные", Первый канал (Калининград)
+#EXTINF:-1 tvg-id="pervy" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="Региональные", Первый канал (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY/variant.m3u8
+
+#EXTINF:-1 tvg-id="pervy" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="Региональные", Первый канал (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_1TV_KLNG/variant.m3u8
 
 #EXTINF:-1 tvg-id="pervy-pl9" tvg-logo="https://epg.iptvx.one/picons/pervy-pl9.png" group-title="Региональные", Первый канал (Камчатка)
@@ -1259,7 +1274,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY/variant.m3u8
 #EXTINF:-1 tvg-id="piatnica" tvg-logo="https://epg.iptvx.one/picons/piatnica.png" group-title="Региональные", Пятница! (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/piatnica.png" group-title="Региональные", Пятница! (Калининград)
+#EXTINF:-1 tvg-id="piatnica" tvg-logo="https://epg.iptvx.one/picons/piatnica.png" group-title="Региональные", Пятница! (Йошкар-Ола)
+http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY/variant.m3u8
+
+#EXTINF:-1 tvg-id="piatnica" tvg-logo="https://epg.iptvx.one/picons/piatnica.png" group-title="Региональные", Пятница! (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY/variant.m3u8
 
 #EXTINF:-1 tvg-id="piatnica" tvg-logo="https://epg.iptvx.one/picons/piatnica.png" group-title="Региональные", Пятница! (Новороссийск)
@@ -1292,7 +1310,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_5TV/variant.m3u8
 #EXTINF:-1 tvg-id="5kanal-ru" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="Региональные", Пятый канал (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_5TV_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="Региональные", Пятый канал (Калининград)
+#EXTINF:-1 tvg-id="5kanal-ru" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="Региональные", Пятый канал (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R02_5TV/variant.m3u8
+
+#EXTINF:-1 tvg-id="5kanal-ru" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="Региональные", Пятый канал (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R02_5TV/variant.m3u8
 
 #EXTINF:-1 tvg-id="5kanal-ru" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="Региональные", Пятый канал (Новороссийск)
@@ -1331,7 +1352,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_RENTV/variant.m3u8
 #EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="Региональные", Рен ТВ (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_RENTV_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="Региональные", Рен ТВ (Калининград)
+#EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="Региональные", Рен ТВ (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R02_RENTV/variant.m3u8
+
+#EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="Региональные", Рен ТВ (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R02_RENTV/variant.m3u8
 
 #EXTINF:-1 tvg-id="rentv" tvg-logo="https://epg.iptvx.one/picons/rentv.png" group-title="Региональные", Рен ТВ (Санкт-Петербург)
@@ -1370,6 +1394,9 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
 #EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Региональные", Россия 1 (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_VLGOB/variant.m3u8
 
+#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Региональные", Россия 1 (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+
 #EXTINF:-1 tvg-id="rossia1-m1" tvg-logo="https://epg.iptvx.one/picons/rossia1-m1.png" group-title="Региональные", Россия 1 (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
 
@@ -1381,6 +1408,9 @@ http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
 
 #EXTINF:-1 tvg-id="rossia1-pl8" tvg-logo="https://epg.iptvx.one/picons/rossia1-pl8.png" group-title="Региональные", Россия 1 (Сахалин)
 https://s14553.cdn.ngenix.net/hls/CH_R04_ROSSIA1_SLIN/variant.m3u8
+
+#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Региональные", Россия 1 (Сочи)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_OTT_STH_KRDAR_ROSSIA1_SCH/variant.m3u8
 
 #EXTINF:-1 tvg-id="rossia1" tvg-logo="https://epg.iptvx.one/picons/rossia1.png" group-title="Региональные", Россия 1 (Старый Оскол)
 http://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_OSK/variant.m3u8
@@ -1406,7 +1436,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Региональные", Россия 24 (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Региональные", Россия 24 (Калининград)
+#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Региональные", Россия 24 (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+
+#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Региональные", Россия 24 (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
 
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="Региональные", Россия 24 (Санкт-Петербург)
@@ -1433,7 +1466,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Региональные", Россия Культура (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Региональные", Россия Культура (Калининград)
+#EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Региональные", Россия Культура (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+
+#EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Региональные", Россия Культура (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
 
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Региональные", Россия Культура (Москва)
@@ -1475,11 +1511,11 @@ http://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_SAMOTLOR/variant.m3u8
 #EXTINF:-1 tvg-id="sampo-tv" tvg-logo="https://epg.iptvx.one/picons/sampo-tv.png" group-title="Региональные", Сампо ТВ
 http://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R01_SAMPOTV/variant.m3u8
 
-#EXTINF:-1 tvg-id="sankt-peterburg" tvg-logo="https://epg.iptvx.one/picons/sankt-peterburg.png" group-title="Региональные", Санкт-Петербург
-http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONAL/variant.m3u8
-
 #EXTINF:-1 tvg-id="sankt-peterburg" tvg-logo="https://epg.iptvx.one/picons/sankt-peterburg.png" group-title="Региональные", Санкт-Петербург HD
 http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
+
+#EXTINF:-1 tvg-id="sankt-peterburg" tvg-logo="https://epg.iptvx.one/picons/sankt-peterburg.png" group-title="Региональные", Санкт-Петербург HD
+http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONAL/variant.m3u8
 
 #EXTINF:-1 tvg-id="saratov-24" tvg-logo="https://epg.iptvx.one/picons/saratov-24.png" group-title="Региональные", Саратов 24 HD
 http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_SARATOV24/variant.m3u8
@@ -1495,6 +1531,12 @@ http://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R01_SEVER/variant.m3u8
 
 #EXTINF:-1 tvg-id="seym-kursk" tvg-logo="https://epg.iptvx.one/picons/seym-kursk.png" group-title="Региональные", Сейм HD
 http://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_SEIM/variant.m3u8
+
+#EXTINF:-1 tvg-id="sibir24" tvg-logo="https://epg.iptvx.one/picons/sibir24.png" group-title="Региональные", Сибирь 24 HD (Новосибирск)
+https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R02_SIBIR24_NSK/variant.m3u8
+
+#EXTINF:-1 tvg-id="sibir24" tvg-logo="https://epg.iptvx.one/picons/sibir24.png" group-title="Региональные", Сибирь 24 HD (Томск)
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R02_SIBIR24_TMSK/variant.m3u8
 
 #EXTINF:-1 tvg-id="solnce" tvg-logo="https://epg.iptvx.one/picons/solnce.png" group-title="Региональные", Солнце (Москва)
 http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_OTT_DISNEY/variant.m3u8
@@ -1532,10 +1574,13 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_STS/variant.m3u8
 #EXTINF:-1 tvg-id="sts" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Региональные", СТС (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_STS_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Региональные", СТС (Калининград)
+#EXTINF:-1 tvg-id="sts" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Региональные", СТС (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R02_STS/variant.m3u8
+
+#EXTINF:-1 tvg-id="sts" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Региональные", СТС (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R02_STS/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Региональные", СТС (Назарово)
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts-pl4.png" group-title="Региональные", СТС (Назарово)
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_PYRAMID_NAZAR/variant.m3u8
 
 #EXTINF:-1 tvg-id="sts" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Региональные", СТС (Санкт-Петербург)
@@ -1586,7 +1631,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Региональные", ТВ Центр (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_TVC_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Региональные", ТВ Центр (Калининград)
+#EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Региональные", ТВ Центр (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
+
+#EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Региональные", ТВ Центр (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
 
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://epg.iptvx.one/picons/tvcentr.png" group-title="Региональные", ТВ Центр (Москва)
@@ -1616,7 +1664,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_TV3/variant.m3u8
 #EXTINF:-1 tvg-id="tv3-ru" tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" group-title="Региональные", ТВ-3 (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_TV3_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" group-title="Региональные", ТВ-3 (Калининград)
+#EXTINF:-1 tvg-id="tv3-ru" tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" group-title="Региональные", ТВ-3 (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R01_TV3/variant.m3u8
+
+#EXTINF:-1 tvg-id="tv3-ru" tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" group-title="Региональные", ТВ-3 (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_TV3/variant.m3u8
 
 #EXTINF:-1 tvg-id="tv3-ru" tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" group-title="Региональные", ТВ-3 (Санкт-Петербург)
@@ -1628,7 +1679,7 @@ http://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_TV3_OSK/variant.m3u8
 #EXTINF:-1 tvg-id="tv7-abakan" tvg-logo="https://epg.iptvx.one/picons/tv7-abakan.png" group-title="Региональные", ТВ-7 HD (Абакан)
 http://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tv7-abakan.png" group-title="Региональные", ТВ-7 HD (Саяногорск)
+#EXTINF:-1 tvg-id="tv7-abakan" tvg-logo="https://epg.iptvx.one/picons/tv7-abakan.png" group-title="Региональные", ТВ-7 HD (Саяногорск)
 http://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R02_TV7_SAYAN/variant.m3u8
 
 #EXTINF:-1 tvg-id="tv-in" tvg-logo="https://epg.iptvx.one/picons/tv-in.png" group-title="Региональные", ТВ-ИН HD (Магнитогорск)
@@ -1664,6 +1715,9 @@ http://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_RYAZ_TKP/variant.m3u8
 #EXTINF:-1 tvg-id="tnv-planeta" tvg-logo="https://epg.iptvx.one/picons/tnv.png" group-title="Региональные", ТНВ-Планета
 http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_TNV/variant.m3u8
 
+#EXTINF:-1 tvg-id="tnv-planeta" tvg-logo="https://epg.iptvx.one/picons/tnv.png" group-title="Региональные", ТНВ-Планета (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R05_TNV/variant.m3u8
+
 #EXTINF:-1 tvg-id="tnv" tvg-logo="https://epg.iptvx.one/picons/tnv-tat.png" group-title="Региональные", ТНВ-Татарстан
 http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
 
@@ -1685,7 +1739,10 @@ http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
 #EXTINF:-1 tvg-id="tnt" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Волгоградская область)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_TNT_VLGOB/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Калининград)
+#EXTINF:-1 tvg-id="tnt" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
+
+#EXTINF:-1 tvg-id="tnt" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
 
 #EXTINF:-1 tvg-id="tnt" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Махачкала)
@@ -1694,7 +1751,7 @@ https://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
 #EXTINF:-1 tvg-id="tnt" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Санкт-Петербург)
 http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Сочи)
+#EXTINF:-1 tvg-id="tnt" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Сочи)
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_TNT_SCH/variant.m3u8
 
 #EXTINF:-1 tvg-id="tnt" tvg-logo="https://epg.iptvx.one/picons/tnt.png" group-title="Региональные", ТНТ (Старый Оскол)
@@ -1724,7 +1781,7 @@ http://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_TOLYTTI24/variant.m3u8
 #EXTINF:-1 tvg-id="tomskoe-vremia" tvg-logo="https://epg.iptvx.one/picons/tomskoe-vremia.png" group-title="Региональные", Томское время HD
 http://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_TOMSK_TOMSKVREMIA/variant.m3u8
 
-#EXTINF:-1 tvg-id="tooku" tvg-logo="https://epg.iptvx.one/picons/tooku.png" group-title="Региональные", Тооку
+#EXTINF:-1 tvg-id="tooku" tvg-logo="https://epg.iptvx.one/picons/tooku.png" group-title="Региональные", Тооку HD
 https://s34351.cdn.ngenix.net/hls/CH_R03_TOOKY/variant.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/iptvxone.png" group-title="Региональные", ТРК Кириши HD (Ленинградская область)
@@ -1760,7 +1817,7 @@ http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8
 #EXTINF:-1 tvg-id="uchaly-tv" tvg-logo="https://epg.iptvx.one/picons/uchaly-tv.png" group-title="Региональные", Учалы ТВ
 http://s45177.cdn.ngenix.net/hls/CH_R02_UCHALYTV/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/feniks.png" group-title="Региональные", Феникс (Усолье-Сибирское)
+#EXTINF:-1 tvg-id="feniks" tvg-logo="https://epg.iptvx.one/picons/feniks.png" group-title="Региональные", Феникс (Усолье-Сибирское)
 https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R04_PHOENIX/variant.m3u8
 
 #EXTINF:-1 tvg-id="xuzur-tv" tvg-logo="https://epg.iptvx.one/picons/xuzur-tv.png" group-title="Региональные", Хузур ТВ HD
@@ -1781,7 +1838,10 @@ http://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_PERETZ/variant.m3u8
 #EXTINF:-1 tvg-id="che" tvg-logo="https://epg.iptvx.one/picons/che.png" group-title="Региональные", Че! (Волгоград)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_PERETZ/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/che.png" group-title="Региональные", Че! (Калининград)
+#EXTINF:-1 tvg-id="che" tvg-logo="https://epg.iptvx.one/picons/che.png" group-title="Региональные", Че! (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R02_PERETZ/variant.m3u8
+
+#EXTINF:-1 tvg-id="che" tvg-logo="https://epg.iptvx.one/picons/che.png" group-title="Региональные", Че! (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R02_PERETZ/variant.m3u8
 
 #EXTINF:-1 tvg-id="che" tvg-logo="https://epg.iptvx.one/picons/che.png" group-title="Региональные", Че! (Майкоп)
@@ -1817,7 +1877,10 @@ http://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R03_U/variant.m3u8
 #EXTINF:-1 tvg-id="yu" tvg-logo="https://epg.iptvx.one/picons/yu.png" group-title="Региональные", Ю (Волгоград)
 http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R03_U/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/yu.png" group-title="Региональные", Ю (Калининград)
+#EXTINF:-1 tvg-id="yu" tvg-logo="https://epg.iptvx.one/picons/yu.png" group-title="Региональные", Ю (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R03_U/variant.m3u8
+
+#EXTINF:-1 tvg-id="yu" tvg-logo="https://epg.iptvx.one/picons/yu.png" group-title="Региональные", Ю (Калининград)
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_U/variant.m3u8
 
 #EXTINF:-1 tvg-id="yu" tvg-logo="https://epg.iptvx.one/picons/yu.png" group-title="Региональные", Ю (Москва)
@@ -1835,7 +1898,7 @@ http://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
 #EXTINF:-1 tvg-id="yurgan" tvg-logo="https://epg.iptvx.one/picons/yurgan.png" group-title="Региональные", Юрган HD
 http://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R01_YURGAN/variant.m3u8
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/utv-cheboxary.png" group-title="Региональные", ЮТВ HD (Чебоксары)
+#EXTINF:-1 tvg-id="utv-cheboxary" tvg-logo="https://epg.iptvx.one/picons/utv-cheboxary.png" group-title="Региональные", ЮТВ HD (Чебоксары)
 http://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_UTV/variant.m3u8
 
 #EXTINF:-1 tvg-id="yakutia24" tvg-logo="https://epg.iptvx.one/picons/yakutia24.png" group-title="Региональные", Якутия 24 HD
@@ -2198,8 +2261,20 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2&offset=-10
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Часовые пояса", СТС (-4)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2&offset=-14400
 
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Часовые пояса", СТС (-5)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2&offset=-18000
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Часовые пояса", СТС (-6)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2&offset=-21600
+
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Часовые пояса", СТС (-7)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2&offset=-25200
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Часовые пояса", СТС (-8)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2&offset=-28800
+
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts.png" group-title="Часовые пояса", СТС (-9)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2&offset=-32400
 
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://epg.iptvx.one/picons/sts-love.png" group-title="Часовые пояса", СТС Love (-10)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8?version=2&offset=-36000
